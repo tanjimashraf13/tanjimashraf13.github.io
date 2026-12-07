@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tanjim Ashraf | Professional Portfolio</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#0b1425;
+  color:#f1f5f9;
+  line-height:1.7;
+}
+nav{
+  max-width:1150px;
+  margin:auto;
+  padding:24px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:15px;
+}
+.logo{
+  font-size:26px;
+  font-weight:800;
+  color:#60a5fa;
+}
+nav a{
+  color:#cbd5e1;
+  text-decoration:none;
+  margin-left:18px;
+  font-size:14px;
+}
+nav a:hover{color:#60a5fa}
+.hero{
+  max-width:1150px;
+  margin:auto;
+  padding:110px 24px 80px;
+}
+.tag{
+  color:#60a5fa;
+  font-size:13px;
+  letter-spacing:3px;
+  font-weight:bold;
+}
+h1{
+  font-size:clamp(42px,7vw,78px);
+  line-height:1.12;
+  letter-spacing:-2px;
+  margin:20px 0;
+}
+.highlight{color:#60a5fa}
+.hero p{
+  color:#b4c2d6;
+  max-width:650px;
+  font-size:18px;
+}
+.btn{
+  display:inline-block;
+  background:#2563eb;
+  color:white;
+  padding:13px 25px;
+  border-radius:8px;
+  text-decoration:none;
+  margin:15px 10px 0 0;
+}
+.btn:hover{background:#1d4ed8}
+.secondary{
+  background:transparent;
+  border:1px solid #526581;
+}
+section{
+  max-width:1150px;
+  margin:auto;
+  padding:60px 24px;
+}
+h2{
+  font-size:34px;
+  margin-top:0;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:18px;
+}
+.card{
+  padding:28px;
+  background:#142238;
+  border:1px solid #263750;
+  border-radius:16px;
+  transition:transform .2s,border-color .2s;
+}
+.card:hover{
+  transform:translateY(-4px);
+  border-color:#60a5fa;
+}
+.card h3{
+  margin:0 0 10px;
+  color:#93c5fd;
+}
+.card p{
+  color:#b4c2d6;
+  font-size:15px;
+}
+.stats{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:18px;
+}
+.stat{
+  background:#142238;
+  padding:24px;
+  border-radius:14px;
+  text-align:center;
+}
+.stat strong{
+  color:#60a5fa;
+  font-size:36px;
+  display:block;
+}
+footer{
+  text-align:center;
+  padding:35px;
+  border-top:1px solid #263750;
+  color:#94a3b8;
+}
+@media(max-width:600px){
+  nav a{margin:0 12px 0 0}
+  .hero{padding-top:65px}
+  section{padding:40px 20px}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">TA.</div>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#work">Expertise</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="tag">BUSINESS × DATA × TECHNOLOGY</div>
+
+  <h1>
+    Hi, I'm Tanjim Ashraf.<br>
+    <span class="highlight">
+      Turning ideas into business impact.
+    </span>
+  </h1>
+
+  <p>
+    Executive, Consumertech at Pathao and a
+    Technology Management graduate from IUT.
+    Passionate about business development,
+    strategy, analytics and technology-driven
+    solutions.
+  </p>
+
+  <a class="btn" href="#work">Explore My Expertise</a>
+  <a class="btn secondary" href="#contact">Get in Touch</a>
+</header>
+
+<section>
+  <div class="stats">
+    <div class="stat">
+      <strong>3.64</strong>
+      Undergraduate CGPA
+    </div>
+    <div class="stat">
+      <strong>1,500+</strong>
+      Delivery Partners Analyzed
+    </div>
+    <div class="stat">
+      <strong>100+</strong>
+      Restaurant Partners Supported
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="tag">01 / ABOUT ME</div>
+  <h2>A multidisciplinary business professional.</h2>
+
+  <p>
+    I combine business knowledge, analytical thinking,
+    technology and creativity to address practical
+    business challenges.
+  </p>
+
+  <p>
+    My experience spans business development,
+    operations, entrepreneurship, creative
+    communication and organizational leadership.
+    I enjoy turning insights into practical strategies
+    and meaningful solutions.
+  </p>
+</section>
+
+<section id="work">
+  <div class="tag">02 / AREAS OF EXPERTISE</div>
+  <h2>What I Do</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Business Strategy</h3>
+      <p>Business case analysis, strategic planning
+      and market opportunities.</p>
+    </div>
+
+    <div class="card">
+      <h3>Data Analytics</h3>
+      <p>Performance analysis, operational
+      reporting and data-driven insights.</p>
+    </div>
+
+    <div class="card">
+      <h3>AI & Automation</h3>
+      <p>Technology-enabled workflows and
+      business process optimization.</p>
+    </div>
+
+    <div class="card">
+      <h3>Marketing & Branding</h3>
+      <p>Brand communication, content planning
+      and promotional strategies.</p>
+    </div>
+
+    <div class="card">
+      <h3>Leadership</h3>
+      <p>Team coordination, event management
+      and organizational development.</p>
+    </div>
+
+    <div class="card">
+      <h3>Creative Works</h3>
+      <p>Graphic design, visual storytelling
+      and digital communication.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="tag">03 / CONTACT</div>
+  <h2>Let's Connect.</h2>
+  <p>Open to professional connections,
+  collaborations and meaningful conversations.</p>
+
+  <a class="btn"
+     href="mailto:tanjimashraf13@gmail.com">
+     Email Me
+  </a>
+</section>
+
+<footer>
+  © 2026 Tanjim Ashraf. All rights reserved.
+</footer>
+
+</body>
+</html>
