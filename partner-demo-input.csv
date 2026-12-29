@@ -1,0 +1,7 @@
+example_id,description,portion,source_file,initial_status
+DEMO-101,Grilled chicken rice bowl,Regular,photo-001.png,missing
+DEMO-102,Mixed vegetable salad,Regular,photo-002.png,missing
+DEMO-103,Creamy penne pasta,Regular,photo-003.png,existing_example
+DEMO-104,Fresh fruit cup,Regular,photo-004.png,missing
+DEMO-105,Grilled chicken rice bowl,Regular,photo-001.png,missing
+DEMO-106,Fresh fruit cup,Regular,photo-004.png,missing

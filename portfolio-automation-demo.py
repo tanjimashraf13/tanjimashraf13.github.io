@@ -1,69 +1,63 @@
-"""Independent, synthetic portfolio demo. No employer data, code or systems.
-Run: python portfolio-automation-demo.py
-Produces a prompt manifest and QA report using fictional menu records.
-No generative model is invoked; the manifest is ready for a separate authorized model.
+"""Public, independent example: download, map, validate and ZIP generated demo files.
+Run from any directory: python portfolio-automation-demo.py
+Only bundled fictional records / AI-generated example images are used.
+No company data, systems, code or live AI model are involved.
 """
 import csv
 import re
+import urllib.request
+import zipfile
 from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
 
-SAMPLE = [
-    ("EX-01", "Vegetable bowl", "Regular", "missing"),
-    ("EX-02", " vegetable bowl ", "Regular", "missing"),
-    ("EX-03", "Vegetable bowl", "Large", "missing"),
-    ("EX-04", "Fruit cup", "Regular", "missing"),
-    ("EX-05", "fruit cup", "Regular", "missing"),
-    ("EX-06", "Pasta", "Regular", "approved"),
-    ("EX-07", "Pasta", "Regular", "missing"),
-    ("EX-08", "Rice bowl", "Regular", "uncertain"),
-    ("EX-09", "", "Regular", "missing"),
-    ("EX-10", "Soup", "Regular", "missing"),
-    ("EX-10", "Salad", "Regular", "missing"),
-    ("EX-11", "Fruit cup", "Large", "missing"),
-]
+ROOT = Path(__file__).resolve().parent
+INPUT = ROOT / "partner-demo-input.csv"
+SOURCES = ROOT / "partner-demo-images"
+OUTPUT = ROOT / "portfolio_demo_output"
+OUTPUT.mkdir(exist_ok=True)
 
-def normalize(value):
-    return re.sub(r"\s+", " ", value.strip().lower())
+def read_source(filename):
+    if not re.fullmatch(r"photo-\d{3}\.png", filename):
+        raise ValueError(f"Unexpected example source: {filename}")
+    # The file URI retrieves the bundled sample, without accessing a company service.
+    with urllib.request.urlopen((SOURCES / filename).as_uri(), timeout=15) as response:
+        data = response.read()
+    if not data.startswith(b"\x89PNG\r\n\x1a\n"):
+        raise ValueError(f"Not a valid PNG signature: {filename}")
+    return filename, data
 
-def make_manifest(rows, style="plain white"):
-    # Quarantine ambiguous descriptions and duplicate identifiers.
-    counts = {}
-    for id_, *_ in rows:
-        counts[id_] = counts.get(id_, 0) + 1
-    valid = [r for r in rows if r[1].strip() and counts[r[0]] == 1 and r[3] in ("missing", "approved")]
-    groups = {}
-    for r in valid:
-        key = (normalize(r[1]), normalize(r[2]))
-        groups.setdefault(key, []).append(r)
-    mapping, prompts = [], []
-    for i, (key, members) in enumerate(groups.items(), 1):
-        asset = f"example-asset-{i:02}.png"
-        approved = any(r[3] == "approved" for r in members)
-        decision = "Reuse approved example source" if approved else "Queue AI prompt"
-        if not approved:
-            dish, variant = key
-            prompts.append((asset, dish, variant, f"Create a realistic {dish}, {variant} portion, on a {style} background. Square composition; centered food; no logos, text or misleading ingredients. Human review required."))
-        for r in members:
-            mapping.append((r[0], asset, decision))
-    for id_, dish, variant, status in rows:
-        if counts[id_] > 1:
-            mapping.append((id_, "", "Review: duplicate identifier"))
-        elif not dish.strip():
-            mapping.append((id_, "", "Review: missing description"))
-        elif status not in ("missing", "approved"):
-            mapping.append((id_, "", "Review: uncertain source"))
-    return mapping, prompts
-
-def write_csv(path, header, rows):
-    with path.open("w", newline="", encoding="utf-8") as f:
-        writer = csv.writer(f); writer.writerow(header); writer.writerows(rows)
+def main():
+    with INPUT.open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    names = [r["example_id"] for r in rows]
+    if len(names) != len(set(names)) or not all(re.fullmatch(r"DEMO-\d{3}", n) for n in names):
+        raise ValueError("Invalid or duplicate example identifiers")
+    if not all(r["description"].strip() and r["portion"].strip() for r in rows):
+        raise ValueError("Incomplete descriptions")
+    # Retrieve each distinct sample only once, even when multiple item rows use it.
+    unique = list(dict.fromkeys(r["source_file"] for r in rows))
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        assets = dict(pool.map(read_source, unique))
+    mapping = []
+    for row in rows:
+        name = row["example_id"] + ".png"
+        (OUTPUT / name).write_bytes(assets[row["source_file"]])
+        mapping.append((row["example_id"], row["description"], row["portion"], row["source_file"], name))
+    mapping_path = OUTPUT / "synthetic-mapping.csv"
+    with mapping_path.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f)
+        writer.writerow(["example_id", "description", "portion", "source_file", "output_file"])
+        writer.writerows(mapping)
+    archive = OUTPUT / "synthetic-renamed-images.zip"
+    with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as z:
+        for _, _, _, _, name in mapping:
+            z.write(OUTPUT / name, name)
+        z.write(mapping_path, mapping_path.name)
+    with zipfile.ZipFile(archive) as z:
+        assert z.testzip() is None and len(z.namelist()) == len(rows) + 1
+    print(f"Retrieved {len(unique)} distinct sources; wrote {len(rows)} renamed files + mapping CSV.")
+    print("ZIP:", archive)
+    print("Visual QA remains a human task. No actual business records were used.")
 
 if __name__ == "__main__":
-    output = Path("portfolio_demo_output")
-    output.mkdir(exist_ok=True)
-    mapping, prompts = make_manifest(SAMPLE)
-    write_csv(output/"sample_input.csv", ["example_id","description","portion","source_status"], SAMPLE)
-    write_csv(output/"qa_mapping.csv", ["example_id","reference","decision"], mapping)
-    write_csv(output/"prompt_manifest.csv", ["asset","dish","portion","prompt"], prompts)
-    print(f"{len(SAMPLE)} input records; {len(prompts)} AI prompts; {sum('Review:' in row[2] for row in mapping)} review records.")
-    print("No actual images were generated. Inspect the prompt manifest and QA mapping.")
+    main()
