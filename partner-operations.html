@@ -11,11 +11,20 @@
 @media(max-width:850px){.wrap{width:calc(100% - 36px)}.hero .wrap{grid-template-columns:1fr;min-height:0;padding:43px 0 28px;gap:22px}.hero p{font-size:17px}.artgrid{max-width:580px;margin:auto}.nav .wrap{padding:12px 0;flex-wrap:wrap;gap:8px}.navlinks{gap:16px;font-size:12px}section{padding:45px 0}.workflow{grid-template-columns:1fr 1fr}.twocol,.lab{grid-template-columns:1fr}.dashboard{padding:15px}.card{padding:20px}.metrics{gap:8px}.metric{padding:10px}.metric small{font-size:12px}.metric p{font-size:11px}.barrow{grid-template-columns:85px 1fr 50px;gap:7px;font-size:12px}.footer .wrap{align-items:flex-start;flex-direction:column}}
 @media(max-width:420px){.metrics{grid-template-columns:1fr}.metric strong{font-size:30px}.artgrid strong{font-size:13px}.motion{font-size:11px}.workflow{grid-template-columns:1fr}.seg button{font-size:12px;padding:7px 9px}.chartbox{padding:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.route i{left:50%}}
+
+/* Skills evidence labs */
+.evidence-lead{background:linear-gradient(120deg,#fff1ef,#fff);border-top:1px solid #f3d5d4}
+.story{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0 28px}.story .card{padding:20px;box-shadow:none}.story .card strong{font-size:13px;color:var(--red);display:block;margin-bottom:7px}.story h3{font-size:20px}.story p{font-size:14px}
+.lab-controls{display:flex;gap:14px;align-items:end;flex-wrap:wrap;margin:18px 0}.lab-controls label{font-size:13px;color:var(--muted);font-weight:700;display:grid;gap:5px}.lab-controls select{min-height:42px;border:1px solid var(--line);border-radius:8px;background:white;padding:8px 10px;color:var(--dark)}
+.lab-controls input[type=number]{width:100px;min-height:42px;border:1px solid var(--line);border-radius:8px;padding:8px; background:#fff}
+.codebox{white-space:pre-wrap;overflow-wrap:anywhere;background:#253238;color:#f7f6f6;padding:18px;border-radius:10px;font:13px/1.7 ui-monospace,Consolas,monospace;margin-top:10px;max-height:280px;overflow:auto}
+.status-pill{display:inline-block;font-size:12px;font-weight:700;border-radius:20px;padding:4px 9px;background:#f0f8ef;color:#2f6641}.status-pill.review{background:#fff0e2;color:#94531b}.status-pill.ai{background:#ffe9e9;color:#ad272d}.lab-out{margin-top:22px}.lab-out h3{font-size:19px;margin:20px 0 10px}.evidence-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:20px}.reason{padding:18px;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;background:#fff;line-height:1.6;font-size:14px}.reason strong{color:var(--dark);display:block;margin-bottom:5px}.subtle{font-size:12px;color:var(--muted)}.decision-table td{white-space:normal}.decision-table td:first-child{min-width:105px}.decision-table td:nth-child(5){min-width:180px}
+@media(max-width:720px){.story,.evidence-grid{grid-template-columns:1fr}.lab-controls{gap:9px}.story .card{padding:16px}}
 </style>
 </head>
 <body>
-<nav class="nav"><div class="wrap"><a class="brand" href="index.html#projects">← Tanjim <span>Ashraf</span></a><div class="navlinks"><a href="#scope">My work</a><a href="#dashboard">Analytics lab</a><a href="#automation">Automation</a><a href="#skills">Skills</a></div></div></nav>
-<header class="hero"><div class="wrap"><div><div class="kicker">Professional experience · Partner operations</div><h1>Analytics &amp;<br>Automation<span>For both sides of delivery.</span></h1><p>Bringing data analysis, process improvement and AI-assisted workflows to restaurant partner operations and delivery rider performance.</p><p class="muted">Independent portfolio case study based on my professional experience at Pathao.</p><div class="actions"><a class="btn" href="#dashboard">Explore synthetic dashboard →</a><a class="btn secondary" href="#scope">View my work</a></div></div>
+<nav class="nav"><div class="wrap"><a class="brand" href="index.html#projects">← Tanjim <span>Ashraf</span></a><div class="navlinks"><a href="#scope">My work</a><a href="#dashboard">Analytics lab</a><a href="#automation">AI automation</a><a href="#decision-lab">Decision lab</a><a href="#skills">Skills</a></div></div></nav>
+<header class="hero"><div class="wrap"><div><div class="kicker">Professional experience · Partner operations</div><h1>Analytics &amp;<br>Automation<span>For both sides of delivery.</span></h1><p>Turning operational signals into decisions and repeatable workflows — across restaurant partner content operations and delivery rider performance.</p><p class="muted">Independent portfolio case study based on my professional experience at Pathao.</p><div class="actions"><a class="btn" href="#automation">Explore technical demos →</a><a class="btn secondary" href="#scope">View my work</a></div></div>
 <div id="hero-art"><div class="artgrid">
 <div class="restaurant"><div class="mini-chart" aria-hidden="true"><i style="--h:32%;--d:0s"></i><i style="--h:48%;--d:.2s"></i><i style="--h:59%;--d:.4s"></i><i style="--h:75%;--d:.6s"></i><i style="--h:93%;--d:.8s"></i></div><div class="art" role="img" aria-label="Illustrated restaurant owner arranging takeaway meals"></div><strong>Restaurant partners</strong></div>
 <div class="rider"><div class="mini-chart" aria-hidden="true"><i style="--h:51%;--d:.5s"></i><i style="--h:78%;--d:.8s"></i><i style="--h:60%;--d:1.1s"></i><i style="--h:88%;--d:1.4s"></i><i style="--h:76%;--d:1.7s"></i></div><div class="art" role="img" aria-label="Illustrated delivery cyclist with red cap"></div><strong>Delivery riders</strong></div>
@@ -29,11 +38,34 @@
 <div class="dashboard"><div class="dash-head"><div class="seg" role="group" aria-label="Partner type"><button type="button" id="restaurant-mode" aria-pressed="true">Restaurants</button><button type="button" id="rider-mode" aria-pressed="false">Delivery riders</button></div><label class="filter">Example period <select id="period"><option value="0">Period A</option><option value="1">Period B</option></select></label></div>
 <div id="metrics" class="metrics" aria-live="polite"></div><div class="chartbox"><h3 id="chart-title"></h3><p class="muted" id="chart-note"></p><div id="bars" class="bars"></div></div><div class="table-scroll"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div><div class="actions"><button type="button" class="btn secondary" id="export-data">Download synthetic CSV</button></div><p class="muted" id="demo-insight" style="margin-top:15px" aria-live="polite"></p></div>
 </div></section>
-<section id="automation"><div class="wrap"><h2>Turning repetitive work into structured workflows</h2><p class="intro">An independent demonstration of data preparation and validation, inspired by the transferable skills I developed in content operations.</p><div class="workflow">
-<article class="card"><div class="stepnum">1</div><h3>Prepare</h3><p>Standardize fictional input records and check required fields.</p></article><article class="card"><div class="stepnum">2</div><h3>Group</h3><p>Group matching descriptions to reduce duplicate creative work.</p></article><article class="card"><div class="stepnum">3</div><h3>Validate</h3><p>Check mapping completeness and flag items needing human review.</p></article><article class="card"><div class="stepnum">4</div><h3>Deliver</h3><p>Produce a clean example mapping for downstream use.</p></article>
-</div>
-<div class="dashboard"><div class="dash-head"><div><h3>Try a synthetic mapping demo</h3><p class="muted">An educational example, not my employer’s workflow or code.</p></div><button type="button" class="btn" id="run">Run demo</button></div><div class="lab"><article class="card"><h3>Sample input</h3><p>Fictional identifiers and food descriptions.</p><pre id="source-list"></pre></article><article class="card"><h3>Mapped output</h3><p>Generic reference filenames, with missing descriptions flagged.</p><pre id="output-list">Run the demo to create the mapping.</pre></article></div><div class="result" id="demo-result" aria-live="polite"><p>Ready to run. No network access or actual images are required.</p></div><div class="actions"><button type="button" class="btn secondary" id="download-map" disabled>Download example mapping</button><button type="button" class="btn secondary" id="reset">Reset</button></div></div>
+<section id="automation" class="evidence-lead"><div class="wrap"><h2>AI-assisted asset pipeline</h2><p class="intro">A reproducible technical demonstration of how structured records can become a validated manifest for AI-assisted creative work, without exposing employer data or implementation.</p>
+<div class="story"><article class="card"><strong>Business problem</strong><h3>Unnecessary rework</h3><p>Repeated descriptions, inconsistent text and missing fields make manual processing inefficient and error-prone.</p></article><article class="card"><strong>Technical solution</strong><h3>Normalize, group, route</h3><p>Clean inputs, preserve variants, detect conflicts, reuse eligible sources and generate one structured AI prompt per eligible group.</p></article><article class="card"><strong>Quality gate</strong><h3>Do not automate uncertainty</h3><p>Quarantine ambiguous inputs. Model output still requires human review for visual accuracy, aspect ratio and misleading content.</p></article></div>
+<div class="notice"><strong>Independent demonstration.</strong> All rows and decision rules below are invented for this portfolio, not copied from Pathao. No AI model is called in this browser demo.</div>
+<div class="dashboard"><div class="dash-head"><div><h3>Run the pipeline</h3><p class="muted">Modify the prompt settings, inspect the outputs and export a model-ready manifest.</p></div><button class="btn" id="run-pipeline" type="button">Run automation →</button></div>
+<div class="lab-controls"><label>Image style<select id="prompt-style"><option value="plain white">Clean white background</option><option value="light wood">Light wood background</option><option value="neutral gray">Neutral gray background</option></select></label><label>Composition<select id="prompt-ratio"><option value="square 1:1">Square 1:1</option><option value="landscape 4:3">Landscape 4:3</option></select></label></div>
+<div class="table-scroll"><table><thead><tr><th>Example ID</th><th>Description</th><th>Portion</th><th>Source status</th></tr></thead><tbody id="pipeline-input"></tbody></table></div>
+<div id="pipeline-output" class="lab-out" hidden>
+<div class="metrics" id="pipeline-metrics" aria-live="polite"></div><p class="muted" id="pipeline-explain"></p>
+<h3>Routing and validation report</h3><div class="table-scroll"><table><thead><tr><th>Example ID</th><th>Reference</th><th>Decision</th></tr></thead><tbody id="pipeline-table"></tbody></table></div>
+<h3>Generated AI prompt</h3><label class="filter">Select example asset <select id="prompt-select"></select></label><pre class="codebox" id="prompt-display"></pre><p class="subtle">A prompt is generated programmatically. Image generation and visual quality assessment would require a separate approved model and human review.</p>
+<div class="actions"><button class="btn" type="button" id="export-prompts">Download prompt manifest</button><button class="btn secondary" type="button" id="export-qa">Download validation report</button></div></div>
+<div class="actions"><a class="btn secondary" href="portfolio-automation-demo.py" download>Download runnable Python example ↓</a><button type="button" class="btn secondary" id="export-input">Download fictional input CSV</button></div>
+<p class="muted" style="margin-top:14px">The independent Python implementation runs locally using the standard library. It is a portfolio demonstration created for this page, not production code or proof of a live AI service.</p></div>
 </div></section>
+<section id="decision-lab" class="demo"><div class="wrap"><h2>Rider analytics: from signals to decisions</h2><p class="intro">A fictional cohort analysis demonstrating analytical judgment: distinguish changes in activity from volume, identify a segment for follow-up, and avoid assuming causation.</p>
+<div class="notice"><strong>All figures and screening thresholds are synthetic.</strong> They are not rider records, performance targets or business rules from any employer.</div>
+<div class="dashboard"><div class="dash-head"><div><h3>Retention &amp; performance diagnostics</h3><p class="muted">Compare two invented observation periods for the same cohorts.</p></div><label class="filter">Illustrative review rule<select id="risk-threshold"><option value="5">Activity rate drops ≥ 5 pp</option><option value="10">Activity rate drops ≥ 10 pp</option><option value="15">Activity rate drops ≥ 15 pp</option></select></label></div><div class="metrics" id="risk-metrics"></div>
+<div class="chartbox"><h3>Activity rate, before vs after</h3><p class="muted">Each group uses the same cohort denominator across both periods. Red = later period, gray = earlier.</p><div id="risk-bars" class="bars"></div></div>
+<div class="table-scroll"><table class="decision-table"><thead><tr><th>Cohort</th><th>Earlier active</th><th>Later active</th><th>Change (pp)</th><th>Analyst action</th></tr></thead><tbody id="risk-table"></tbody></table></div>
+<div class="evidence-grid"><div class="reason"><strong>Interpretation</strong><span id="risk-insight"></span></div><div class="reason"><strong>Analytical safeguard</strong>Activity loss is not automatically permanent churn. Validate observation windows, availability and possible reporting gaps before taking action. The review rule is illustrative, not a policy or individual performance judgment.</div></div><div class="actions"><button class="btn secondary" id="risk-download" type="button">Download synthetic cohort analysis</button></div>
+<details style="margin-top:24px"><summary style="font-weight:700;cursor:pointer">View example SQL logic</summary><pre class="codebox">SELECT cohort,
+       SUM(active_before) * 100.0 / NULLIF(SUM(members), 0) AS before_rate,
+       SUM(active_after) * 100.0 / NULLIF(SUM(members), 0) AS after_rate
+FROM synthetic_cohorts
+GROUP BY cohort;
+-- Calculate rate change in percentage points.
+-- Investigate the signal; do not infer cause from correlation.</pre><p class="muted">Illustrative SQL technique, not a company query or schema.</p></details>
+</div></div></section>
 <section id="skills"><div class="wrap"><h2>My contributions &amp; transferable skills</h2><p class="intro">Combining analytical thinking with hands-on operational work, automation and clear reporting.</p><div class="twocol"><article class="card"><h3>Data &amp; operational analysis</h3><ul><li>Spreadsheet-based analysis and reporting</li><li>Performance trends, comparisons and segmentation</li><li>Data cleaning, validation and quality checks</li><li>Operational problem identification and capacity planning</li></ul></article><article class="card"><h3>Automation &amp; execution</h3><ul><li>Python and Google Colab workflows</li><li>Generative AI and prompt engineering</li><li>CSV mapping, file management and duplicate reduction</li><li>Process optimization and human quality assurance</li></ul></article></div><div class="skills"><span class="skill">Excel</span><span class="skill">Google Sheets</span><span class="skill">Python</span><span class="skill">Google Colab</span><span class="skill">CSV processing</span><span class="skill">Generative AI</span><span class="skill">Operational analytics</span></div><div class="notice" style="margin-top:28px;margin-bottom:0"><strong>Confidentiality:</strong> This independent case study describes transferable professional experience. All sample data, illustrations, demonstrations and calculations were created solely for this portfolio. No actual employer records, partner identities, internal business metrics, company code, systems, process rules or performance claims are published. This is not an official Pathao product or endorsement.</div></div></section>
 </main>
 <footer class="footer"><div class="wrap"><p>© Tanjim Ashraf · Personal portfolio</p><a href="index.html#projects">← Back to other projects</a></div></footer>
@@ -76,11 +108,66 @@ $('restaurant-mode').addEventListener('click',()=>{mode='restaurant';refresh()})
 function csv(rows){return rows.map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n')}
 function download(name,rows){const url=URL.createObjectURL(new Blob([csv(rows)],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 $('export-data').addEventListener('click',()=>{const rows=sample[mode][Number($('period').value)];const heads=mode==='restaurant'?['fictional_restaurant','menu_records','with_images','coverage_percent']:['fictional_cohort','members','active','activity_rate_percent','example_trips'];download('synthetic-'+mode+'-period-'+$('period').value+'.csv',[heads,...rows.map(r=>[r[0],r[1],r[2],pct(r[2],r[1]),...(mode==='rider'?[r[3]]:[])])])});
-const demoInput=[['DEMO-01','Vegetable bowl'],['DEMO-02','Fruit cup'],['DEMO-03','vegetable bowl'],['DEMO-04',''],['DEMO-05','Fruit cup']];
-let mapped=[];
-$('source-list').textContent='example_id,description\n'+demoInput.map(r=>r.join(',')).join('\n');
-function run(){const groups=new Map();mapped=demoInput.map(([id,label])=>{const key=label.trim().toLowerCase();if(!key)return [id,'','Review'];if(!groups.has(key))groups.set(key,'example-image-'+String(groups.size+1).padStart(2,'0')+'.png');return [id,groups.get(key),'Mapped']});$('output-list').textContent='example_id,reference,status\n'+mapped.map(r=>r.join(',')).join('\n');const valid=mapped.filter(r=>r[2]==='Mapped').length;$('demo-result').innerHTML='<p><strong>'+groups.size+'</strong> unique example references · <strong>'+valid+'</strong> mapped records · <strong>'+(mapped.length-valid)+'</strong> flagged for review. No real images were generated.</p>';$('download-map').disabled=false}
-$('run').addEventListener('click',run);$('download-map').addEventListener('click',()=>{if(mapped.length)download('synthetic-mapping.csv',[['example_id','fictional_reference','status'],...mapped])});$('reset').addEventListener('click',()=>{mapped=[];$('output-list').textContent='Run the demo to create the mapping.';$('demo-result').innerHTML='<p>Ready to run. No network access or actual images are required.</p>';$('download-map').disabled=true});
+
+const pipelineInput=[
+ ['EX-01','Vegetable bowl','Regular','missing'],['EX-02',' vegetable bowl ','Regular','missing'],['EX-03','Vegetable bowl','Large','missing'],['EX-04','Fruit cup','Regular','missing'],['EX-05','fruit cup','Regular','missing'],['EX-06','Pasta','Regular','approved'],['EX-07','Pasta','Regular','missing'],['EX-08','Rice bowl','Regular','uncertain'],['EX-09','','Regular','missing'],['EX-10','Soup','Regular','missing'],['EX-10','Salad','Regular','missing'],['EX-11','Fruit cup','Large','missing']
+];
+const norm=s=>s.trim().toLowerCase().replace(/\s+/g,' ');
+const inputHead=['example_id','description','portion','source_status'];
+$('pipeline-input').innerHTML=pipelineInput.map(r=>'<tr>'+r.map(v=>'<td>'+clean(v||'—')+'</td>').join('')+'</tr>').join('');
+let manifest=[],qa=[];
+function pipeline(){
+ const counts=new Map(), groups=new Map();manifest=[];qa=[];
+ pipelineInput.forEach(r=>counts.set(r[0],(counts.get(r[0])||0)+1));
+ for(const r of pipelineInput){
+  const [id,desc,portion,status]=r;
+  if(counts.get(id)>1){qa.push([id,'','Review: duplicate identifier']);continue}
+  if(!desc.trim()){qa.push([id,'','Review: missing description']);continue}
+  if(!['missing','approved'].includes(status)){qa.push([id,'','Review: uncertain source']);continue}
+  const key=JSON.stringify([norm(desc),norm(portion)]);
+  if(!groups.has(key))groups.set(key,[]);
+  groups.get(key).push(r);
+ }
+ let count=0;
+ for(const rows of groups.values()){
+  const ref='example-asset-'+String(++count).padStart(2,'0')+'.png', approved=rows.some(r=>r[3]==='approved');
+  const decision=approved?'Reuse approved example source':'Queue AI prompt';
+  rows.forEach(r=>qa.push([r[0],ref,decision]));
+  if(!approved){
+   const dish=norm(rows[0][1]), portion=norm(rows[0][2]), style=$('prompt-style').value,ratio=$('prompt-ratio').value;
+   manifest.push([ref,dish,portion,'Create a realistic '+dish+', '+portion+' portion, on a '+style+' background. '+ratio+' composition; center the food; preserve plausible ingredients and portion. No logos, watermarks or text. Human review required.']);
+  }
+ }
+ const review=qa.filter(r=>r[2].startsWith('Review')).length, valid=qa.length-review, missingValid=pipelineInput.filter(r=>r[3]==='missing'&&qa.some(q=>q[0]===r[0]&&!q[2].startsWith('Review'))).length;
+ $('pipeline-metrics').innerHTML=[['AI prompts queued',manifest.length,'One per eligible group'],['Review records',review,'Requires manual decision'],['Eligible records',valid,'Grouped or reused']].map(x=>metric(...x)).join('');
+ $('pipeline-explain').textContent='Illustrative comparison: '+missingValid+' eligible missing records could have required individual prompts; this example queues '+manifest.length+' prompts. This is a simulated workload difference, not historical time or cost savings.';
+ $('pipeline-table').innerHTML=qa.map(r=>'<tr><td>'+clean(r[0])+'</td><td>'+clean(r[1]||'—')+'</td><td><span class="status-pill '+(r[2].startsWith('Review')?'review':r[2].startsWith('Queue')?'ai':'')+'">'+clean(r[2])+'</span></td></tr>').join('');
+ $('prompt-select').innerHTML=manifest.map((r,i)=>'<option value="'+i+'">'+clean(r[1]+' · '+r[2])+'</option>').join('');
+ $('prompt-select').value='0';showPrompt();$('pipeline-output').hidden=false;
+}
+function showPrompt(){$('prompt-display').textContent=manifest[Number($('prompt-select').value)]?.[3]||'No prompts queued.'}
+$('run-pipeline').addEventListener('click',pipeline);$('prompt-select').addEventListener('change',showPrompt);
+for(const id of ['prompt-style','prompt-ratio'])$(id).addEventListener('change',()=>{if(!$('pipeline-output').hidden)pipeline()});
+$('export-input').addEventListener('click',()=>download('synthetic-asset-input.csv',[inputHead,...pipelineInput]));
+$('export-prompts').addEventListener('click',()=>download('synthetic-prompt-manifest.csv',[['asset','dish','portion','prompt'],...manifest]));
+$('export-qa').addEventListener('click',()=>download('synthetic-qa-report.csv',[['example_id','reference','decision'],...qa]));
+// Completely invented aggregate observations; not based on actual values or distributions.
+const risk=[['Cohort A',40,34,31],['Cohort B',25,20,14],['Cohort C',20,13,14],['Cohort D',15,10,8]];
+let riskExport=[];
+function reviewCohorts(){
+ const threshold=Number($('risk-threshold').value), total=sum(risk,1), bef=sum(risk,2), aft=sum(risk,3), change=(aft-bef)/total*100;
+ const rows=risk.map(([name,n,b,a])=>{const before=b/n*100,after=a/n*100,delta=after-before;return {name,n,b,a,before,after,delta,flag:delta<=-threshold}});
+ const flagged=rows.filter(r=>r.flag).sort((a,b)=>a.delta-b.delta);
+ const f=n=>(n>=0?'+':'')+n.toFixed(1);
+ $('risk-metrics').innerHTML=[['Earlier activity', (bef/total*100).toFixed(1)+'%','Weighted across cohorts'],['Later activity',(aft/total*100).toFixed(1)+'%',f(change)+' pp vs earlier'],['Flagged cohorts',flagged.length,'Using selected example rule']].map(x=>metric(...x)).join('');
+ $('risk-bars').innerHTML=rows.map(r=>'<div class="barrow"><span>'+r.name+'</span><div><div class="bartrack" style="margin-bottom:4px"><div class="barfill" style="width:'+r.before+'%;background:#aeb8bc"></div></div><div class="bartrack"><div class="barfill" style="width:'+r.after+'%"></div></div></div><span class="barval">'+r.before.toFixed(0)+' → '+r.after.toFixed(0)+'%</span></div>').join('');
+ $('risk-table').innerHTML=rows.map(r=>'<tr><td>'+r.name+'</td><td>'+r.b+' / '+r.n+'</td><td>'+r.a+' / '+r.n+'</td><td>'+f(r.delta)+'</td><td><span class="status-pill '+(r.flag?'review':'')+'">'+(r.flag?'Investigate cohort':'Monitor trend')+'</span></td></tr>').join('');
+ $('risk-insight').textContent=flagged.length?'Prioritize '+flagged[0].name+' for exploratory review because its activity-rate decline is '+Math.abs(flagged[0].delta).toFixed(1)+' percentage points. Compare possible factors and validate data before recommending an intervention.':'No cohorts meet this selected fictional rule. Continue monitoring rather than forcing a conclusion.';
+ riskExport=rows.map(r=>[r.name,r.n,r.b,r.a,r.before.toFixed(1),r.after.toFixed(1),r.delta.toFixed(1),r.flag?'Investigate':'Monitor']);
+}
+$('risk-threshold').addEventListener('change',reviewCohorts);
+$('risk-download').addEventListener('click',()=>download('synthetic-cohort-analysis.csv',[['cohort','members','earlier_active','later_active','earlier_rate','later_rate','change_pp','review'],...riskExport]));
+reviewCohorts();
 refresh();
 </script>
 </body>
