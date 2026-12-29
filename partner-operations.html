@@ -20,10 +20,17 @@
 .codebox{white-space:pre-wrap;overflow-wrap:anywhere;background:#253238;color:#f7f6f6;padding:18px;border-radius:10px;font:13px/1.7 ui-monospace,Consolas,monospace;margin-top:10px;max-height:280px;overflow:auto}
 .status-pill{display:inline-block;font-size:12px;font-weight:700;border-radius:20px;padding:4px 9px;background:#f0f8ef;color:#2f6641}.status-pill.review{background:#fff0e2;color:#94531b}.status-pill.ai{background:#ffe9e9;color:#ad272d}.lab-out{margin-top:22px}.lab-out h3{font-size:19px;margin:20px 0 10px}.evidence-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:20px}.reason{padding:18px;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;background:#fff;line-height:1.6;font-size:14px}.reason strong{color:var(--dark);display:block;margin-bottom:5px}.subtle{font-size:12px;color:var(--muted)}.decision-table td{white-space:normal}.decision-table td:first-child{min-width:105px}.decision-table td:nth-child(5){min-width:180px}
 @media(max-width:720px){.story,.evidence-grid{grid-template-columns:1fr}.lab-controls{gap:9px}.story .card{padding:16px}}
+.visual-comparison,.retention-compare{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0}.compare-card{border:1px solid var(--line);border-radius:17px;background:#fff;box-shadow:var(--shadow);padding:20px;min-width:0}.compare-heading{margin-bottom:16px}.compare-heading h3{font-size:22px;margin:8px 0 4px}.compare-heading p{font-size:13px}.state-label{display:inline-block;font-size:12px;font-weight:750;padding:5px 10px;border-radius:30px}.state-label.before{background:#f0f0f0;color:#676d71}.state-label.after{background:#eaf6ee;color:#23663c}.mock-app{border:1px solid #e4e7e6;border-radius:19px;overflow:hidden;background:#f9faf8;max-width:430px;margin:auto}.mock-top{padding:14px 16px;background:#233c39;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:8px}.mock-brand{font-size:20px;font-weight:800;letter-spacing:-.04em}.mock-tag{font-size:10px;color:#d5e2df}.mock-title{padding:15px 18px}.mock-title h3{font-size:22px}.mock-title p{font-size:12px}.mock-menu{padding:0 12px 14px;display:grid;gap:8px}.menu-item{display:flex;gap:13px;align-items:center;padding:9px;background:#fff;border:1px solid #e7eeea;border-radius:10px;min-width:0}.menu-photo{width:76px;height:76px;border-radius:8px;object-fit:cover;flex-shrink:0}.menu-placeholder{width:76px;height:76px;flex-shrink:0;background:#eee;border:1px dashed #cbd0d0;border-radius:8px;display:grid;place-content:center;text-align:center;color:#777;font-size:10px}.menu-info{min-width:0}.menu-info strong{display:block;font-size:14px;line-height:1.3}.menu-info small{color:#777;font-size:11px}.menu-flag{margin-left:auto;font-size:10px;font-weight:700;color:#37634d;white-space:nowrap}.mock-before .menu-flag{color:#8d6660}.flow-panel,.efficiency-panel{border:1px solid var(--line);background:#fff;padding:24px;border-radius:17px;margin:22px 0;box-shadow:var(--shadow)}.stage-track{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:20px 0}.stage-pill{border:1px solid var(--line);border-radius:10px;padding:12px 9px;min-height:72px;display:flex;flex-direction:column;justify-content:center;line-height:1.3;font-size:13px;color:var(--muted)}.stage-pill strong{font-size:12px;color:var(--red);display:block;margin-bottom:4px}.stage-pill.current{border-color:var(--red);background:#fff5f5;color:var(--dark)}.stage-pill.done{border-color:#c3e4cd;background:#f2faf4;color:#326646}.workflow-stage{min-height:160px;padding:20px;border:1px solid var(--line);border-radius:12px;background:#fafafa}.workflow-stage h3{font-size:20px;margin-bottom:7px}.workflow-stage p{font-size:14px}.file-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:15px}.filetile{border:1px solid var(--line);border-radius:10px;background:white;padding:7px;min-width:0}.filetile img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:7px;display:block}.filetile small{display:block;font-size:10px;overflow-wrap:anywhere;font-family:ui-monospace,monospace;margin-top:7px}.flow-table{margin:12px 0}.rider-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.r-stage{padding:13px;border:1px solid var(--line);border-radius:10px;color:#737d7f;font-size:12px}.r-stage strong{display:block;font-size:14px}.r-stage span{display:block}.r-stage.active{background:#fff0f0;border-color:#e98b8b;color:var(--dark)}.r-stage.complete{background:#f2faf4;border-color:#c5e0cb;color:#37634d}.rider-dots{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;max-width:330px;margin:20px auto}.rider-dot{aspect-ratio:1;border-radius:50%;background:#cbd1d0;transition:background .3s}.rider-dot.active{background:#347f63}.rider-dot.recovered{background:#f3a43b}.rider-dot.inactive{background:#d5d8d7}.rider-stat{text-align:center;font-size:15px;color:#6b7478}.rider-stat strong{color:var(--dark);font-size:24px;margin:0 3px}.rider-legend{font-size:11px;color:#737d7f}.efficiency-panel .metrics{margin-top:16px}.workflow-stage .table-scroll{max-height:230px}
+@media(max-width:760px){.visual-comparison,.retention-compare{grid-template-columns:1fr}.flow-panel,.efficiency-panel{padding:15px}.stage-track{grid-template-columns:repeat(2,1fr)}.stage-pill{min-height:54px}.file-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.rider-steps{grid-template-columns:1fr}.mock-app{max-width:100%}.compare-card{padding:15px}.workflow-stage{padding:15px}.menu-flag{display:none}}
+
+
+.benchmark{background:#fff}.benchmark-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:24px 0}.benchmark-card{background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:var(--shadow);min-width:0}.benchmark-card.featured{border:2px solid var(--red)}.benchmark-head{padding:15px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px}.benchmark-head h3{font-size:21px}.benchmark-head span{font-size:11px;color:#a92a2f;font-weight:700}.benchmark-image{display:block;width:100%;background:#f6f6f6;border:0;padding:0;cursor:zoom-in}.benchmark-image img{display:block;width:100%;height:auto}.benchmark-copy{padding:16px}.benchmark-copy p{font-size:14px;line-height:1.55}.benchmark-caption{font-size:12px;color:var(--muted)}.benchmark-note{padding:18px;border-left:4px solid var(--red);background:#fff5f4;border-radius:10px;margin:20px 0;font-size:14px}.screen-modal{border:0;padding:14px;border-radius:14px;max-width:min(95vw,780px);width:100%;background:#fff;max-height:94vh;overflow:auto}.screen-modal::backdrop{background:#202a2ec9}.screen-modal-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:3px 3px 12px;position:sticky;top:-14px;background:white}.screen-modal img{display:block;width:min(100%,640px);height:auto;margin:auto}.screen-modal button{border:1px solid var(--line);background:white;padding:7px 12px;border-radius:8px;color:var(--dark)}
+@media(max-width:760px){.benchmark-grid{grid-template-columns:1fr}.benchmark-card{max-width:430px;width:100%;margin:auto}.benchmark-image img{max-height:680px;object-fit:contain}.benchmark-head{padding:12px 14px}}
+
 </style>
 </head>
 <body>
-<nav class="nav"><div class="wrap"><a class="brand" href="index.html#projects">← Tanjim <span>Ashraf</span></a><div class="navlinks"><a href="#scope">My work</a><a href="#dashboard">Analytics lab</a><a href="#automation">AI automation</a><a href="#decision-lab">Decision lab</a><a href="#skills">Skills</a></div></div></nav>
+<nav class="nav"><div class="wrap"><a class="brand" href="index.html#projects">← Tanjim <span>Ashraf</span></a><div class="navlinks"><a href="#scope">My work</a><a href="#dashboard">Analytics lab</a><a href="#automation">Workflow demo</a><a href="#benchmark">Market comparison</a><a href="#decision-lab">Rider retention</a><a href="#skills">Skills</a></div></div></nav>
 <header class="hero"><div class="wrap"><div><div class="kicker">Professional experience · Partner operations</div><h1>Analytics &amp;<br>Automation<span>For both sides of delivery.</span></h1><p>Turning operational signals into decisions and repeatable workflows — across restaurant partner content operations and delivery rider performance.</p><p class="muted">Independent portfolio case study based on my professional experience at Pathao.</p><div class="actions"><a class="btn" href="#automation">Explore technical demos →</a><a class="btn secondary" href="#scope">View my work</a></div></div>
 <div id="hero-art"><div class="artgrid">
 <div class="restaurant"><div class="mini-chart" aria-hidden="true"><i style="--h:32%;--d:0s"></i><i style="--h:48%;--d:.2s"></i><i style="--h:59%;--d:.4s"></i><i style="--h:75%;--d:.6s"></i><i style="--h:93%;--d:.8s"></i></div><div class="art" role="img" aria-label="Illustrated restaurant owner arranging takeaway meals"></div><strong>Restaurant partners</strong></div>
@@ -38,34 +45,58 @@
 <div class="dashboard"><div class="dash-head"><div class="seg" role="group" aria-label="Partner type"><button type="button" id="restaurant-mode" aria-pressed="true">Restaurants</button><button type="button" id="rider-mode" aria-pressed="false">Delivery riders</button></div><label class="filter">Example period <select id="period"><option value="0">Period A</option><option value="1">Period B</option></select></label></div>
 <div id="metrics" class="metrics" aria-live="polite"></div><div class="chartbox"><h3 id="chart-title"></h3><p class="muted" id="chart-note"></p><div id="bars" class="bars"></div></div><div class="table-scroll"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div><div class="actions"><button type="button" class="btn secondary" id="export-data">Download synthetic CSV</button></div><p class="muted" id="demo-insight" style="margin-top:15px" aria-live="polite"></p></div>
 </div></section>
-<section id="automation" class="evidence-lead"><div class="wrap"><h2>AI-assisted asset pipeline</h2><p class="intro">A reproducible technical demonstration of how structured records can become a validated manifest for AI-assisted creative work, without exposing employer data or implementation.</p>
-<div class="story"><article class="card"><strong>Business problem</strong><h3>Unnecessary rework</h3><p>Repeated descriptions, inconsistent text and missing fields make manual processing inefficient and error-prone.</p></article><article class="card"><strong>Technical solution</strong><h3>Normalize, group, route</h3><p>Clean inputs, preserve variants, detect conflicts, reuse eligible sources and generate one structured AI prompt per eligible group.</p></article><article class="card"><strong>Quality gate</strong><h3>Do not automate uncertainty</h3><p>Quarantine ambiguous inputs. Model output still requires human review for visual accuracy, aspect ratio and misleading content.</p></article></div>
-<div class="notice"><strong>Independent demonstration.</strong> All rows and decision rules below are invented for this portfolio, not copied from Pathao. No AI model is called in this browser demo.</div>
-<div class="dashboard"><div class="dash-head"><div><h3>Run the pipeline</h3><p class="muted">Modify the prompt settings, inspect the outputs and export a model-ready manifest.</p></div><button class="btn" id="run-pipeline" type="button">Run automation →</button></div>
-<div class="lab-controls"><label>Image style<select id="prompt-style"><option value="plain white">Clean white background</option><option value="light wood">Light wood background</option><option value="neutral gray">Neutral gray background</option></select></label><label>Composition<select id="prompt-ratio"><option value="square 1:1">Square 1:1</option><option value="landscape 4:3">Landscape 4:3</option></select></label></div>
-<div class="table-scroll"><table><thead><tr><th>Example ID</th><th>Description</th><th>Portion</th><th>Source status</th></tr></thead><tbody id="pipeline-input"></tbody></table></div>
-<div id="pipeline-output" class="lab-out" hidden>
-<div class="metrics" id="pipeline-metrics" aria-live="polite"></div><p class="muted" id="pipeline-explain"></p>
-<h3>Routing and validation report</h3><div class="table-scroll"><table><thead><tr><th>Example ID</th><th>Reference</th><th>Decision</th></tr></thead><tbody id="pipeline-table"></tbody></table></div>
-<h3>Generated AI prompt</h3><label class="filter">Select example asset <select id="prompt-select"></select></label><pre class="codebox" id="prompt-display"></pre><p class="subtle">A prompt is generated programmatically. Image generation and visual quality assessment would require a separate approved model and human review.</p>
-<div class="actions"><button class="btn" type="button" id="export-prompts">Download prompt manifest</button><button class="btn secondary" type="button" id="export-qa">Download validation report</button></div></div>
-<div class="actions"><a class="btn secondary" href="portfolio-automation-demo.py" download>Download runnable Python example ↓</a><button type="button" class="btn secondary" id="export-input">Download fictional input CSV</button></div>
-<p class="muted" style="margin-top:14px">The independent Python implementation runs locally using the standard library. It is a portfolio demonstration created for this page, not production code or proof of a live AI service.</p></div>
+<section id="automation" class="evidence-lead"><div class="wrap">
+  <h2>Restaurant operations: manual to automated</h2>
+  <p class="intro">A visual, reproducible example of turning missing menu imagery into a consistent catalog. The screenshots are an original fictional interface, and every food photo is AI-generated specifically for this demonstration.</p>
+  <div class="notice"><strong>Sandbox only:</strong> Fictional items, filenames and timings. No production screenshots, partner records, employer systems or actual productivity metrics.</div>
+  <div class="visual-comparison">
+    <article class="compare-card"><div class="compare-heading"><span class="state-label before">Before</span><h3>Incomplete catalog</h3><p>1 of 4 pictured menu items has an image (25%).</p></div><div class="mock-app"><div class="mock-top"><span class="mock-brand">Bite &amp; Go</span><span class="mock-tag">Fictional demo</span></div><div class="mock-title"><h3>Harbor Kitchen</h3><p>Fresh bowls &amp; everyday favorites</p></div><div id="mock-before" class="mock-menu"></div></div></article>
+    <article class="compare-card"><div class="compare-heading"><span id="after-badge" class="state-label after">After · preview</span><h3>Visual, consistent catalog</h3><p id="after-caption">Illustrative target. Complete the workflow to reveal the result.</p></div><div class="mock-app"><div class="mock-top"><span class="mock-brand">Bite &amp; Go</span><span class="mock-tag">Fictional demo</span></div><div class="mock-title"><h3>Harbor Kitchen</h3><p>Fresh bowls &amp; everyday favorites</p></div><div id="mock-after" class="mock-menu"></div></div></article>
+  </div>
+  <div class="flow-panel">
+    <div class="dash-head"><div><h3>Experience the workflow</h3><p class="muted">Choose an approach. Step through it manually, or let the automated demonstration run.</p></div><div class="seg" role="group" aria-label="Workflow approach"><button id="manual-mode" type="button" aria-pressed="true">Manual process</button><button id="auto-mode" type="button" aria-pressed="false">Python-assisted</button></div></div>
+    <div class="stage-track" id="stage-track"></div>
+    <div class="workflow-stage" id="workflow-stage" aria-live="polite"></div>
+    <div class="actions"><button id="next-stage" class="btn" type="button">Start workflow →</button><button id="auto-run" class="btn" type="button" hidden>Run full automation →</button><button id="reset-flow" class="btn secondary" type="button">Reset</button></div>
+    <div class="actions" id="flow-downloads" hidden><button id="download-batch" class="btn" type="button">Download renamed image ZIP ↓</button><button id="download-mapping" class="btn secondary" type="button">Download mapping CSV</button><p class="muted" id="zip-status" aria-live="polite"></p></div>
+    <div class="actions"><a class="btn secondary" href="portfolio-automation-demo.py" download>Download independent Python script ↓</a><a class="btn secondary" href="partner-demo-input.csv" download>Download sample input CSV</a></div>
+    <p class="muted" style="margin-top:12px">The browser runs a JavaScript equivalent of the publicly shareable Python example. Images were pre-generated for this project; the demo retrieves their public sample files and creates an actual renamed ZIP. It does not call a live model or pretend to publish to a real delivery app.</p>
+  </div>
+  <div class="efficiency-panel"><h3>How automation can reduce repetitive work</h3><p class="muted">Editable, hypothetical timing assumptions. These are not measured outcomes from Pathao. Generation and human visual review are excluded equally from both estimates.</p>
+    <div class="lab-controls"><label>Menu records<input id="eff-count" type="number" min="1" max="5000" value="120"></label><label>Unique image share (%)<input id="eff-unique" type="number" min="1" max="100" value="65"></label><label>Manual download (sec / unique)<input id="eff-download" type="number" min="0" max="300" value="35"></label><label>Manual rename (sec / record)<input id="eff-rename" type="number" min="0" max="300" value="20"></label><label>Batch setup (minutes)<input id="eff-setup" type="number" min="0" max="120" value="4"></label><label>Automated fetch (sec / unique)<input id="eff-auto" type="number" min="0" max="300" value="3"></label><label>Automated write / rename (sec / record)<input id="eff-write" type="number" min="0" max="300" value="1"></label></div>
+    <div id="eff-metrics" class="metrics"></div><div id="eff-bars" class="bars"></div><p id="eff-note" class="muted" style="margin-top:13px" aria-live="polite"></p>
+  </div>
 </div></section>
-<section id="decision-lab" class="demo"><div class="wrap"><h2>Rider analytics: from signals to decisions</h2><p class="intro">A fictional cohort analysis demonstrating analytical judgment: distinguish changes in activity from volume, identify a segment for follow-up, and avoid assuming causation.</p>
-<div class="notice"><strong>All figures and screening thresholds are synthetic.</strong> They are not rider records, performance targets or business rules from any employer.</div>
-<div class="dashboard"><div class="dash-head"><div><h3>Retention &amp; performance diagnostics</h3><p class="muted">Compare two invented observation periods for the same cohorts.</p></div><label class="filter">Illustrative review rule<select id="risk-threshold"><option value="5">Activity rate drops ≥ 5 pp</option><option value="10">Activity rate drops ≥ 10 pp</option><option value="15">Activity rate drops ≥ 15 pp</option></select></label></div><div class="metrics" id="risk-metrics"></div>
-<div class="chartbox"><h3>Activity rate, before vs after</h3><p class="muted">Each group uses the same cohort denominator across both periods. Red = later period, gray = earlier.</p><div id="risk-bars" class="bars"></div></div>
-<div class="table-scroll"><table class="decision-table"><thead><tr><th>Cohort</th><th>Earlier active</th><th>Later active</th><th>Change (pp)</th><th>Analyst action</th></tr></thead><tbody id="risk-table"></tbody></table></div>
-<div class="evidence-grid"><div class="reason"><strong>Interpretation</strong><span id="risk-insight"></span></div><div class="reason"><strong>Analytical safeguard</strong>Activity loss is not automatically permanent churn. Validate observation windows, availability and possible reporting gaps before taking action. The review rule is illustrative, not a policy or individual performance judgment.</div></div><div class="actions"><button class="btn secondary" id="risk-download" type="button">Download synthetic cohort analysis</button></div>
-<details style="margin-top:24px"><summary style="font-weight:700;cursor:pointer">View example SQL logic</summary><pre class="codebox">SELECT cohort,
-       SUM(active_before) * 100.0 / NULLIF(SUM(members), 0) AS before_rate,
-       SUM(active_after) * 100.0 / NULLIF(SUM(members), 0) AS after_rate
-FROM synthetic_cohorts
-GROUP BY cohort;
--- Calculate rate change in percentage points.
--- Investigate the signal; do not infer cause from correlation.</pre><p class="muted">Illustrative SQL technique, not a company query or schema.</p></details>
-</div></div></section>
+<section id="benchmark" class="benchmark"><div class="wrap">
+<h2>From backend operations to customer experience</h2>
+<p class="intro">A real-world visual comparison of customer-facing BFC (Best Fried Chicken) menu listings across three food delivery platforms. I contributed to the BFC catalog content shown on Pathao. This comparison focuses on content presentation, not app interface design.</p>
+<div class="notice"><strong>Evidence snapshot · 29 December 2026.</strong> Screenshots supplied from customer-facing views, cropped only to omit phone status/navigation and unnecessary lower-screen content. Products, branches, categories and listing order may differ; the screenshots are not a controlled like-for-like benchmark or proof of platform-wide superiority.</div>
+<div class="benchmark-grid">
+<article class="benchmark-card"><div class="benchmark-head"><h3>Foodie</h3></div><button class="benchmark-image" type="button" data-screen="foodi" aria-label="Enlarge Foodie BFC screenshot"><img src="partner-benchmark-images/foodi.webp" alt="Foodie BFC customer-facing menu screenshot, showing fried chicken items with varied photo backgrounds" loading="lazy"></button><div class="benchmark-copy"><p>Images use varied settings, including promotional or branded backdrops. The presentation is visually less uniform across these visible listings.</p></div></article>
+<article class="benchmark-card featured"><div class="benchmark-head"><h3>Pathao</h3><span>My content contribution</span></div><button class="benchmark-image" type="button" data-screen="pathao" aria-label="Enlarge Pathao BFC screenshot"><img src="partner-benchmark-images/pathao.webp" alt="Pathao BFC customer-facing menu screenshot with consistent dark wood backgrounds and centered chicken photography" loading="lazy"></button><div class="benchmark-copy"><p>Consistent dark wood backdrops, warm tones and centered food compositions create a coherent visual style in this sample.</p><p style="margin-top:9px"><strong>QA opportunity:</strong> the two- and three-piece listings appear to use the same photo; portion accuracy should be checked independently.</p></div></article>
+<article class="benchmark-card"><div class="benchmark-head"><h3>Foodpanda</h3></div><button class="benchmark-image" type="button" data-screen="foodpanda" aria-label="Enlarge Foodpanda BFC screenshot"><img src="partner-benchmark-images/foodpanda.webp" alt="Foodpanda BFC customer-facing menu screenshot showing chicken images on blue, white and neutral backgrounds" loading="lazy"></button><div class="benchmark-copy"><p>Strong food visibility in individual images, with a mix of white, blue and neutral backgrounds across these visible listings.</p></div></article>
+</div>
+<p class="benchmark-caption">Select any screenshot to enlarge. The original customer-facing platform interfaces and restaurant content belong to their respective rights holders. No internal dashboards, operational data or private information are shown.</p>
+<div class="benchmark-note"><strong>What this demonstrates:</strong> a content operations team can contribute to a more consistent customer-facing catalog by standardizing image presentation and carefully validating product-to-image mapping. My contribution is to catalog content, not ownership of the platform's interface or the restaurant's entire menu. This snapshot illustrates visual consistency, not measured effects on sales, conversion or overall app quality.</div>
+<div class="table-scroll"><table><thead><tr><th>Criterion</th><th>Observed in these screenshots</th></tr></thead><tbody><tr><td>Background consistency</td><td>Pathao's visible listings use a similar warm, dark backdrop; the other samples show more variety.</td></tr><tr><td>Composition</td><td>Pathao's sample uses centered plated food with similar framing.</td></tr><tr><td>Product-to-image accuracy</td><td>Requires SKU-level verification; visual polish alone does not establish accuracy.</td></tr><tr><td>Business impact</td><td>Not inferred from screenshots; would require authorized, controlled measurement.</td></tr></tbody></table></div>
+</div></section>
+<dialog class="screen-modal" id="benchmark-modal"><div class="screen-modal-head"><h3 id="screen-title">Menu screenshot</h3><button id="screen-close" type="button">Close ×</button></div><img id="screen-full" alt=""></dialog>
+
+<section id="decision-lab" class="demo"><div class="wrap">
+  <h2>Delivery operations: turning analysis into retention actions</h2><p class="intro">An illustrative example of how activity analysis can guide proportionate rider support, followed by measurement. Real impact must be confirmed with approved aggregate evidence.</p>
+  <div class="notice"><strong>Simulation, not actual Pathao results.</strong> The starting cohort, inactivity signals, support response and outcomes are invented. An observed change alone does not establish causation.</div>
+  <div class="flow-panel">
+    <div class="dash-head"><div><h3>Review a fictional rider cohort</h3><p class="muted">100 initially active example riders; 24 become inactive in the hypothetical baseline period.</p></div><button type="button" class="btn" id="analyze-riders">Analyze signals →</button></div>
+    <div class="rider-steps"><div id="r-step1" class="r-stage active"><strong>1 · Detect</strong><span>Identify changes in engagement</span></div><div id="r-step2" class="r-stage"><strong>2 · Diagnose</strong><span>Review possible barriers</span></div><div id="r-step3" class="r-stage"><strong>3 · Support &amp; measure</strong><span>Model a hypothetical response</span></div></div>
+    <div id="rider-analysis" hidden><h3 style="margin-top:24px">Synthetic inactivity signals</h3><p class="muted">Groups are fictional and mutually exclusive for this example; they are hypotheses, not proven explanations.</p><div class="table-scroll"><table><thead><tr><th>Possible barrier</th><th class="num">Inactive riders</th><th>Illustrative follow-up</th></tr></thead><tbody id="rider-groups"></tbody></table></div><div class="actions"><button type="button" class="btn" id="rider-support">Model a support scenario →</button><button type="button" class="btn secondary" id="rider-reset">Reset analysis</button></div></div>
+    <div id="rider-scenario" hidden><div class="lab-controls"><label style="min-width:220px">Assumed share of inactive riders returning <select id="recovery-rate"><option value="0">0% — no recovery</option><option value="25">25% — limited response</option><option value="50" selected>50% — example response</option><option value="75">75% — strong response</option></select></label></div><p class="muted">This assumption is selected for the simulation; analysis does not guarantee this response.</p></div>
+    <div class="retention-compare">
+      <article class="compare-card"><div class="compare-heading"><span class="state-label before">Baseline</span><h3>Without modeled recovery</h3><p>100 initially active example riders</p></div><div class="rider-dots" id="dots-before" role="img" aria-label="76 active and 24 inactive fictional riders"></div><div class="rider-stat"><strong>76%</strong> active · <strong>24%</strong> inactive</div></article>
+      <article class="compare-card"><div class="compare-heading"><span class="state-label after">After · modeled response</span><h3>With assumed return after support</h3><p>Same 100 initially active example riders</p></div><div class="rider-dots" id="dots-after" role="img" aria-label="Scenario not yet applied"></div><div class="rider-stat" id="rider-after-stat">Run analysis to model recovery.</div></article>
+    </div>
+    <div id="rider-kpis" class="metrics" style="margin-top:18px"></div><div class="evidence-grid"><div class="reason"><strong>Decision and measurement</strong><span id="rider-insight">Identify potential barriers first. Follow up only when the relevant data and context are valid.</span></div><div class="reason"><strong>Critical thinking</strong>Validate activity windows, eligibility and reporting gaps. Measure returning and continuing activity over a consistent future window, compare against a suitable baseline, and account for external changes. Inactivity is only a churn proxy here.</div></div><div class="actions"><button type="button" class="btn secondary" id="rider-csv" hidden>Download fictional scenario CSV</button></div>
+  </div>
+</div></section>
 <section id="skills"><div class="wrap"><h2>My contributions &amp; transferable skills</h2><p class="intro">Combining analytical thinking with hands-on operational work, automation and clear reporting.</p><div class="twocol"><article class="card"><h3>Data &amp; operational analysis</h3><ul><li>Spreadsheet-based analysis and reporting</li><li>Performance trends, comparisons and segmentation</li><li>Data cleaning, validation and quality checks</li><li>Operational problem identification and capacity planning</li></ul></article><article class="card"><h3>Automation &amp; execution</h3><ul><li>Python and Google Colab workflows</li><li>Generative AI and prompt engineering</li><li>CSV mapping, file management and duplicate reduction</li><li>Process optimization and human quality assurance</li></ul></article></div><div class="skills"><span class="skill">Excel</span><span class="skill">Google Sheets</span><span class="skill">Python</span><span class="skill">Google Colab</span><span class="skill">CSV processing</span><span class="skill">Generative AI</span><span class="skill">Operational analytics</span></div><div class="notice" style="margin-top:28px;margin-bottom:0"><strong>Confidentiality:</strong> This independent case study describes transferable professional experience. All sample data, illustrations, demonstrations and calculations were created solely for this portfolio. No actual employer records, partner identities, internal business metrics, company code, systems, process rules or performance claims are published. This is not an official Pathao product or endorsement.</div></div></section>
 </main>
 <footer class="footer"><div class="wrap"><p>© Tanjim Ashraf · Personal portfolio</p><a href="index.html#projects">← Back to other projects</a></div></footer>
@@ -109,65 +140,128 @@ function csv(rows){return rows.map(row=>row.map(v=>'"'+String(v).replaceAll('"',
 function download(name,rows){const url=URL.createObjectURL(new Blob([csv(rows)],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 $('export-data').addEventListener('click',()=>{const rows=sample[mode][Number($('period').value)];const heads=mode==='restaurant'?['fictional_restaurant','menu_records','with_images','coverage_percent']:['fictional_cohort','members','active','activity_rate_percent','example_trips'];download('synthetic-'+mode+'-period-'+$('period').value+'.csv',[heads,...rows.map(r=>[r[0],r[1],r[2],pct(r[2],r[1]),...(mode==='rider'?[r[3]]:[])])])});
 
-const pipelineInput=[
- ['EX-01','Vegetable bowl','Regular','missing'],['EX-02',' vegetable bowl ','Regular','missing'],['EX-03','Vegetable bowl','Large','missing'],['EX-04','Fruit cup','Regular','missing'],['EX-05','fruit cup','Regular','missing'],['EX-06','Pasta','Regular','approved'],['EX-07','Pasta','Regular','missing'],['EX-08','Rice bowl','Regular','uncertain'],['EX-09','','Regular','missing'],['EX-10','Soup','Regular','missing'],['EX-10','Salad','Regular','missing'],['EX-11','Fruit cup','Large','missing']
-];
-const norm=s=>s.trim().toLowerCase().replace(/\s+/g,' ');
-const inputHead=['example_id','description','portion','source_status'];
-$('pipeline-input').innerHTML=pipelineInput.map(r=>'<tr>'+r.map(v=>'<td>'+clean(v||'—')+'</td>').join('')+'</tr>').join('');
-let manifest=[],qa=[];
-function pipeline(){
- const counts=new Map(), groups=new Map();manifest=[];qa=[];
- pipelineInput.forEach(r=>counts.set(r[0],(counts.get(r[0])||0)+1));
- for(const r of pipelineInput){
-  const [id,desc,portion,status]=r;
-  if(counts.get(id)>1){qa.push([id,'','Review: duplicate identifier']);continue}
-  if(!desc.trim()){qa.push([id,'','Review: missing description']);continue}
-  if(!['missing','approved'].includes(status)){qa.push([id,'','Review: uncertain source']);continue}
-  const key=JSON.stringify([norm(desc),norm(portion)]);
-  if(!groups.has(key))groups.set(key,[]);
-  groups.get(key).push(r);
- }
- let count=0;
- for(const rows of groups.values()){
-  const ref='example-asset-'+String(++count).padStart(2,'0')+'.png', approved=rows.some(r=>r[3]==='approved');
-  const decision=approved?'Reuse approved example source':'Queue AI prompt';
-  rows.forEach(r=>qa.push([r[0],ref,decision]));
-  if(!approved){
-   const dish=norm(rows[0][1]), portion=norm(rows[0][2]), style=$('prompt-style').value,ratio=$('prompt-ratio').value;
-   manifest.push([ref,dish,portion,'Create a realistic '+dish+', '+portion+' portion, on a '+style+' background. '+ratio+' composition; center the food; preserve plausible ingredients and portion. No logos, watermarks or text. Human review required.']);
-  }
- }
- const review=qa.filter(r=>r[2].startsWith('Review')).length, valid=qa.length-review, missingValid=pipelineInput.filter(r=>r[3]==='missing'&&qa.some(q=>q[0]===r[0]&&!q[2].startsWith('Review'))).length;
- $('pipeline-metrics').innerHTML=[['AI prompts queued',manifest.length,'One per eligible group'],['Review records',review,'Requires manual decision'],['Eligible records',valid,'Grouped or reused']].map(x=>metric(...x)).join('');
- $('pipeline-explain').textContent='Illustrative comparison: '+missingValid+' eligible missing records could have required individual prompts; this example queues '+manifest.length+' prompts. This is a simulated workload difference, not historical time or cost savings.';
- $('pipeline-table').innerHTML=qa.map(r=>'<tr><td>'+clean(r[0])+'</td><td>'+clean(r[1]||'—')+'</td><td><span class="status-pill '+(r[2].startsWith('Review')?'review':r[2].startsWith('Queue')?'ai':'')+'">'+clean(r[2])+'</span></td></tr>').join('');
- $('prompt-select').innerHTML=manifest.map((r,i)=>'<option value="'+i+'">'+clean(r[1]+' · '+r[2])+'</option>').join('');
- $('prompt-select').value='0';showPrompt();$('pipeline-output').hidden=false;
+// Independent sample data and AI-generated assets made for this portfolio.
+const photoPath='partner-demo-images/';
+const menuRows=[['DEMO-101','Grilled chicken rice bowl','Regular','photo-001.png',false],['DEMO-102','Mixed vegetable salad','Regular','photo-002.png',false],['DEMO-103','Creamy penne pasta','Regular','photo-003.png',true],['DEMO-104','Fresh fruit cup','Regular','photo-004.png',false],['DEMO-105','Grilled chicken rice bowl','Regular','photo-001.png',false],['DEMO-106','Fresh fruit cup','Regular','photo-004.png',false]];
+const uniquePhotos=[...new Set(menuRows.map(r=>r[3]))];
+const steps=['Read sample CSV','Select AI images','Download files','Rename & map','Validate & display'];
+let approach='manual',stage=-1,runToken=0,busy=false,fetched=new Map(),renamed=new Map(),zipReady=false;
+const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+const htmlEsc=clean;
+const fileName=r=>r[0]+'.png';
+function renderMenu(id,complete){
+ const rows=menuRows.slice(0,4);
+ $(id).innerHTML=rows.map(r=>'<div class="menu-item">'+(complete||r[4]?'<img class="menu-photo" src="'+photoPath+r[3]+'" alt="'+htmlEsc(r[1])+'">':'<div class="menu-placeholder">No image<br>available</div>')+'<div class="menu-info"><strong>'+htmlEsc(r[1])+'</strong><small>Regular portion</small></div><span class="menu-flag">'+(complete||r[4]?'Photo ready':'Missing')+'</span></div>').join('');
 }
-function showPrompt(){$('prompt-display').textContent=manifest[Number($('prompt-select').value)]?.[3]||'No prompts queued.'}
-$('run-pipeline').addEventListener('click',pipeline);$('prompt-select').addEventListener('change',showPrompt);
-for(const id of ['prompt-style','prompt-ratio'])$(id).addEventListener('change',()=>{if(!$('pipeline-output').hidden)pipeline()});
-$('export-input').addEventListener('click',()=>download('synthetic-asset-input.csv',[inputHead,...pipelineInput]));
-$('export-prompts').addEventListener('click',()=>download('synthetic-prompt-manifest.csv',[['asset','dish','portion','prompt'],...manifest]));
-$('export-qa').addEventListener('click',()=>download('synthetic-qa-report.csv',[['example_id','reference','decision'],...qa]));
-// Completely invented aggregate observations; not based on actual values or distributions.
-const risk=[['Cohort A',40,34,31],['Cohort B',25,20,14],['Cohort C',20,13,14],['Cohort D',15,10,8]];
-let riskExport=[];
-function reviewCohorts(){
- const threshold=Number($('risk-threshold').value), total=sum(risk,1), bef=sum(risk,2), aft=sum(risk,3), change=(aft-bef)/total*100;
- const rows=risk.map(([name,n,b,a])=>{const before=b/n*100,after=a/n*100,delta=after-before;return {name,n,b,a,before,after,delta,flag:delta<=-threshold}});
- const flagged=rows.filter(r=>r.flag).sort((a,b)=>a.delta-b.delta);
- const f=n=>(n>=0?'+':'')+n.toFixed(1);
- $('risk-metrics').innerHTML=[['Earlier activity', (bef/total*100).toFixed(1)+'%','Weighted across cohorts'],['Later activity',(aft/total*100).toFixed(1)+'%',f(change)+' pp vs earlier'],['Flagged cohorts',flagged.length,'Using selected example rule']].map(x=>metric(...x)).join('');
- $('risk-bars').innerHTML=rows.map(r=>'<div class="barrow"><span>'+r.name+'</span><div><div class="bartrack" style="margin-bottom:4px"><div class="barfill" style="width:'+r.before+'%;background:#aeb8bc"></div></div><div class="bartrack"><div class="barfill" style="width:'+r.after+'%"></div></div></div><span class="barval">'+r.before.toFixed(0)+' → '+r.after.toFixed(0)+'%</span></div>').join('');
- $('risk-table').innerHTML=rows.map(r=>'<tr><td>'+r.name+'</td><td>'+r.b+' / '+r.n+'</td><td>'+r.a+' / '+r.n+'</td><td>'+f(r.delta)+'</td><td><span class="status-pill '+(r.flag?'review':'')+'">'+(r.flag?'Investigate cohort':'Monitor trend')+'</span></td></tr>').join('');
- $('risk-insight').textContent=flagged.length?'Prioritize '+flagged[0].name+' for exploratory review because its activity-rate decline is '+Math.abs(flagged[0].delta).toFixed(1)+' percentage points. Compare possible factors and validate data before recommending an intervention.':'No cohorts meet this selected fictional rule. Continue monitoring rather than forcing a conclusion.';
- riskExport=rows.map(r=>[r.name,r.n,r.b,r.a,r.before.toFixed(1),r.after.toFixed(1),r.delta.toFixed(1),r.flag?'Investigate':'Monitor']);
+function thumbnails(files,final=false){
+ return '<div class="file-grid">'+files.map(r=>'<div class="filetile"><img src="'+photoPath+r.source+'" alt="'+htmlEsc(r.title||'Example menu image')+'"><small>'+htmlEsc(final?r.name:r.source)+'</small></div>').join('')+'</div>';
 }
-$('risk-threshold').addEventListener('change',reviewCohorts);
-$('risk-download').addEventListener('click',()=>download('synthetic-cohort-analysis.csv',[['cohort','members','earlier_active','later_active','earlier_rate','later_rate','change_pp','review'],...riskExport]));
-reviewCohorts();
+function flowTable(rows,head){
+ return '<div class="table-scroll flow-table"><table><thead><tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+htmlEsc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+}
+function renderStage(){
+ $('manual-mode').setAttribute('aria-pressed',String(approach==='manual'));$('auto-mode').setAttribute('aria-pressed',String(approach==='auto'));
+ $('stage-track').innerHTML=steps.map((x,i)=>'<div class="stage-pill '+(stage>i?'done':stage===i?'current':'')+'"><strong>'+(stage>i?'✓':String(i+1).padStart(2,'0'))+'</strong>'+x+'</div>').join('');
+ const box=$('workflow-stage');
+ if(stage===-1){box.innerHTML='<h3>Start with incomplete image coverage</h3><p>'+(approach==='manual'?'Step through fetching each distinct file and renaming each record individually.':'Run the batch pipeline to fetch distinct images in parallel and map all IDs automatically.')+'</p>'}
+ else if(stage===0){box.innerHTML='<h3>Input records</h3><p>Six sample menu rows, four unique image references. Two repeated dishes share imagery only because their fictional descriptions and portions match.</p>'+flowTable(menuRows.map(r=>[r[0],r[1],r[2],r[4]?'Existing image':'Missing image']),['Example ID','Description','Portion','Initial state'])}
+ else if(stage===1){box.innerHTML='<h3>Prepared AI-generated source assets</h3><p>These four original AI-generated photos were created specifically for the portfolio. One represents an existing approved example; the other three illustrate newly prepared assets. The visitor does not invoke a live model.</p>'+thumbnails(uniquePhotos.map(source=>({source,title:menuRows.find(r=>r[3]===source)[1]})))}
+ else if(stage===2){box.innerHTML='<h3>Download source files · '+fetched.size+' / '+uniquePhotos.length+'</h3><p>'+(approach==='manual'?'Retrieve one file per click, as in a manual workflow.':'The batch routine retrieves each distinct public sample file once.')+'</p>'+(fetched.size?thumbnails([...fetched.keys()].map(source=>({source,title:menuRows.find(r=>r[3]===source)[1]}))):'')}
+ else if(stage===3){box.innerHTML='<h3>Rename and map · '+renamed.size+' / '+menuRows.length+'</h3><p>'+(approach==='manual'?'Create one output reference per click.':'The routine maps every record to its expected filename and reuses the same source bytes where appropriate.')+'</p>'+(renamed.size?thumbnails([...renamed.values()],true):'')}
+ else if(stage===4){const ok=renamed.size===menuRows.length&&menuRows.every(r=>renamed.has(fileName(r)));box.innerHTML='<h3>Validation</h3><p>'+(ok?'All six example IDs have an output file; four distinct source photos were reused as appropriate.':'Some output files are missing; review before continuing.')+' Visual correctness is a separate human QA step.</p>'+flowTable(menuRows.map(r=>[r[0],r[3],fileName(r),renamed.has(fileName(r))?'Mapped':'Missing']),['Example ID','Source','Output','Check'])}
+ else {box.innerHTML='<h3>Complete · fictional catalog updated</h3><p>Six image files have been mapped, including two intentional duplicates. Download the actual renamed images and mapping. The app preview is a local mockup, not an employer system.</p>'+thumbnails([...renamed.values()],true)}
+ const complete=stage===5;
+ renderMenu('mock-after',complete);$('after-badge').textContent=complete?'After · complete':'After · pending';$('after-caption').textContent=complete?'4 of 4 pictured menu items now have imagery (100% illustrative coverage).':'Complete the workflow to reveal the after state.';
+ $('next-stage').hidden=approach==='auto';$('auto-run').hidden=approach!=='auto';$('next-stage').disabled=busy||complete;$('auto-run').disabled=busy||complete;$('reset-flow').disabled=false;
+ $('next-stage').textContent=stage===-1?'Start workflow →':stage===2&&fetched.size<uniquePhotos.length?'Download next file →':stage===3&&renamed.size<menuRows.length?'Rename next record →':complete?'Complete':'Next step →';
+ $('flow-downloads').hidden=!complete;zipReady=complete;
+}
+function resetFlow(mode=approach){runToken++;approach=mode;stage=-1;busy=false;fetched=new Map();renamed=new Map();$('zip-status').textContent='';renderStage()}
+async function retrieve(source,token){
+ if(fetched.has(source))return;
+ const response=await fetch(photoPath+source,{cache:'force-cache'});if(!response.ok)throw new Error('Sample image could not be downloaded');
+ const bytes=new Uint8Array(await response.arrayBuffer());if(token===runToken)fetched.set(source,bytes);
+}
+function renameRecord(r){
+ const bytes=fetched.get(r[3]);if(!bytes)throw new Error('Missing downloaded source');
+ renamed.set(fileName(r),{name:fileName(r),source:r[3],title:r[1],bytes});
+}
+function flowError(){busy=false;renderStage();$('workflow-stage').insertAdjacentHTML('beforeend','<p style="color:#a62b31;margin-top:12px">Sample retrieval failed. Open the deployed GitHub Pages site (or serve these files with a local HTTP server), confirm the image folder was uploaded, and retry.</p>')}
+$('manual-mode').addEventListener('click',()=>resetFlow('manual'));$('auto-mode').addEventListener('click',()=>resetFlow('auto'));$('reset-flow').addEventListener('click',()=>resetFlow());
+$('next-stage').addEventListener('click',async()=>{if(busy||stage>=5)return;const token=runToken;try{
+ if(stage===2&&fetched.size<uniquePhotos.length){busy=true;renderStage();await retrieve(uniquePhotos.find(x=>!fetched.has(x)),token);if(token!==runToken)return;busy=false}
+ else if(stage===3&&renamed.size<menuRows.length){renameRecord(menuRows.find(r=>!renamed.has(fileName(r))))}
+ else stage++;
+ renderStage()
+ }catch(e){if(token===runToken)flowError()}});
+$('auto-run').addEventListener('click',async()=>{if(busy)return;const token=++runToken;busy=true;fetched=new Map();renamed=new Map();try{
+ for(let s=0;s<=5;s++){if(token!==runToken)return;stage=s;renderStage();await pause(420);if(token!==runToken)return;
+ if(s===2){await Promise.all(uniquePhotos.map(x=>retrieve(x,token)));if(token!==runToken)return;renderStage();await pause(350)}
+ if(s===3){menuRows.forEach(renameRecord);renderStage();await pause(350)}
+ }
+ if(token===runToken){busy=false;renderStage()}
+ }catch(e){if(token===runToken)flowError()}});
+const crcTable=Uint32Array.from({length:256},(_,i)=>{let n=i;for(let j=0;j<8;j++)n=n&1?0xedb88320^(n>>>1):n>>>1;return n>>>0});
+function crc32(bytes){let c=0xffffffff;for(const b of bytes)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function zipStore(entries){
+ const parts=[], central=[];let offset=0,centralLen=0;const enc=new TextEncoder();
+ for(const {name,bytes} of entries){
+  const filename=enc.encode(name), crc=crc32(bytes);
+  const local=new Uint8Array(30+filename.length),l=new DataView(local.buffer);
+  l.setUint32(0,0x04034b50,true);l.setUint16(4,20,true);l.setUint16(6,0x800,true);l.setUint16(12,33,true);l.setUint32(14,crc,true);l.setUint32(18,bytes.length,true);l.setUint32(22,bytes.length,true);l.setUint16(26,filename.length,true);local.set(filename,30);
+  const cd=new Uint8Array(46+filename.length),d=new DataView(cd.buffer);
+  d.setUint32(0,0x02014b50,true);d.setUint16(4,20,true);d.setUint16(6,20,true);d.setUint16(8,0x800,true);d.setUint16(14,33,true);d.setUint32(16,crc,true);d.setUint32(20,bytes.length,true);d.setUint32(24,bytes.length,true);d.setUint16(28,filename.length,true);d.setUint32(42,offset,true);cd.set(filename,46);
+  parts.push(local,bytes);central.push(cd);offset+=local.length+bytes.length;centralLen+=cd.length;
+ }
+ const end=new Uint8Array(22),e=new DataView(end.buffer);e.setUint32(0,0x06054b50,true);e.setUint16(8,entries.length,true);e.setUint16(10,entries.length,true);e.setUint32(12,centralLen,true);e.setUint32(16,offset,true);return new Blob([...parts,...central,end],{type:'application/zip'});
+}
+function saveBlob(name,blob){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+const mapRows=()=>[['example_id','description','portion','source_file','output_file'],...menuRows.map(r=>[r[0],r[1],r[2],r[3],fileName(r)])];
+$('download-batch').addEventListener('click',()=>{if(!zipReady)return;const entries=[...renamed.values()].map(r=>({name:r.name,bytes:r.bytes}));entries.push({name:'synthetic-mapping.csv',bytes:new TextEncoder().encode(csv(mapRows()))});saveBlob('synthetic-renamed-images.zip',zipStore(entries));$('zip-status').textContent='ZIP prepared: 6 renamed images + a mapping CSV.'});
+$('download-mapping').addEventListener('click',()=>{if(zipReady)download('synthetic-mapping.csv',mapRows())});
+renderMenu('mock-before',false);resetFlow();
+function number(id,min,max){const value=Number($(id).value);return Math.max(min,Math.min(max,Number.isFinite(value)?value:min))}
+const effIds=['eff-count','eff-unique','eff-download','eff-rename','eff-setup','eff-auto','eff-write'];
+function efficiency(){
+ const n=Math.max(1,Math.round(number('eff-count',1,5000))),u=Math.max(1,Math.round(n*number('eff-unique',1,100)/100));
+ const manual=(u*number('eff-download',0,300)+n*number('eff-rename',0,300))/60,auto=number('eff-setup',0,120)+(u*number('eff-auto',0,300)+n*number('eff-write',0,300))/60;
+ const delta=manual-auto,ratio=manual>0?100*delta/manual:null,max=Math.max(manual,auto,1);
+ $('eff-metrics').innerHTML=[['Manual estimate',manual.toFixed(1)+' min','Distinct downloads + per-record renaming'],['Automated estimate',auto.toFixed(1)+' min','Batch setup + fetch + write time'],['Modeled time difference',(delta>=0?'+':'')+delta.toFixed(1)+' min',ratio===null?'No baseline duration':ratio.toFixed(0)+'% relative reduction (negative = increase)']].map(x=>metric(...x)).join('');
+ $('eff-bars').innerHTML=[['Manual',manual],['Automated',auto]].map(([l,v],i)=>'<div class="barrow"><span>'+l+'</span><div class="bartrack"><div class="barfill" style="background:'+(i?'#347f63':'#a9b0b1')+';width:'+100*v/max+'%"></div></div><span class="barval">'+v.toFixed(1)+'</span></div>').join('');
+ $('eff-note').textContent=n+' records · '+u+' distinct images. This deliberately simplified estimate excludes AI generation, upload and human QA in both cases; it is not a benchmark or a historical saving.';
+}
+effIds.forEach(id=>$(id).addEventListener('input',efficiency));efficiency();
+// Independent synthetic rider example. Counts are invented.
+const riderGroups=[['Early onboarding friction',8,'Offer onboarding guidance'],['Reduced engagement',7,'Ask about barriers and support needs'],['Availability constraints',5,'Understand availability preferences'],['Unresolved support issue',4,'Review and resolve reported issues']];
+let riderAnalyzed=false,riderModeled=false;
+function dots(id,active,recovered,inactive){$(id).innerHTML=Array.from({length:100},(_,i)=>'<span class="rider-dot '+(i<active?'active':i<active+recovered?'recovered':'inactive')+'" aria-hidden="true"></span>').join('');$(id).setAttribute('aria-label',active+' continuing active, '+recovered+' modeled returned, '+inactive+' inactive fictional riders')}
+function runRider(){
+ dots('dots-before',76,0,24);const recovered=riderModeled?Math.round(24*Number($('recovery-rate').value)/100):0,active=76+recovered,inactive=24-recovered;
+ dots('dots-after',76,recovered,24-recovered);
+ $('rider-analysis').hidden=!riderAnalyzed;$('rider-scenario').hidden=!riderModeled;$('rider-csv').hidden=!riderModeled;
+ $('r-step1').className='r-stage '+(riderAnalyzed?'complete':'active');$('r-step2').className='r-stage '+(riderModeled?'complete':riderAnalyzed?'active':'');$('r-step3').className='r-stage '+(riderModeled?'active':'');
+ $('rider-after-stat').innerHTML=riderModeled?'<strong>'+active+'%</strong> active · <strong>'+inactive+'%</strong> inactive<br><span class="rider-legend">Green = continuing active · Amber = assumed returning · Gray = inactive</span>':'Run analysis to model recovery.';
+ $('rider-kpis').innerHTML=riderModeled?[['Modeled active rate',active+'%','Baseline: 76%'],['Modeled inactivity proxy',inactive+'%','Baseline: 24%'],['Assumed return',recovered+' riders',recovered+' percentage-point improvement']].map(x=>metric(...x)).join(''):'';
+ $('rider-insight').textContent=riderModeled?'Under the selected assumption, '+recovered+' of 24 inactive riders return. Activity increases from 76% to '+active+'% and the inactivity proxy falls from 24% to '+inactive+'%. This is conditional arithmetic, not measured or causal evidence.':riderAnalyzed?'Review potential barriers by cohort. Use context to decide whether onboarding guidance, supportive follow-up or issue resolution is appropriate.':'Identify potential barriers first. Follow up only when the relevant data and context are valid.';
+}
+$('rider-groups').innerHTML=riderGroups.map(r=>'<tr><td>'+r[0]+'</td><td class="num">'+r[1]+'</td><td>'+r[2]+'</td></tr>').join('');
+$('analyze-riders').addEventListener('click',()=>{riderAnalyzed=true;runRider()});$('rider-support').addEventListener('click',()=>{riderModeled=true;runRider()});$('rider-reset').addEventListener('click',()=>{riderAnalyzed=false;riderModeled=false;runRider()});$('recovery-rate').addEventListener('change',runRider);
+$('rider-csv').addEventListener('click',()=>{if(!riderModeled)return;const recovered=Math.round(24*Number($('recovery-rate').value)/100);download('synthetic-retention-scenario.csv',[['scenario','cohort_size','active','inactive','assumed_return'],['baseline',100,76,24,0],['modeled_support',100,76+recovered,24-recovered,recovered]])});runRider();
+
+
+const screenshotNames={foodi:'Foodie',pathao:'Pathao',foodpanda:'Foodpanda'};
+const benchmarkDialog=$('benchmark-modal');
+document.querySelectorAll('[data-screen]').forEach(button=>button.addEventListener('click',()=>{
+ const key=button.dataset.screen;
+ if(!screenshotNames[key])return;
+ $('screen-title').textContent=screenshotNames[key]+' — BFC menu';
+ $('screen-full').src='partner-benchmark-images/'+key+'.webp';
+ $('screen-full').alt=screenshotNames[key]+' customer-facing BFC menu screenshot';
+ benchmarkDialog.showModal();
+}));
+$('screen-close').addEventListener('click',()=>benchmarkDialog.close());
+benchmarkDialog.addEventListener('click',e=>{if(e.target===benchmarkDialog)benchmarkDialog.close()});
+
 refresh();
 </script>
 </body>
