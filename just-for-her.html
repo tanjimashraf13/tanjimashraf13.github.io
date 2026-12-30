@@ -84,7 +84,7 @@ h1,h2,h3,p{margin-top:0}h2{font-size:clamp(36px,6.2vw,78px);letter-spacing:-.055
 .dragging .pack{transition:none}
 .face{position:absolute;backface-visibility:hidden;box-shadow:inset 0 0 8px #533d5c20;transform-style:preserve-3d}
 .front,.rear{width:140px;height:300px;left:0;top:0;border-radius:14px;background-color:#f8f3fa}
-.front{transform:translateZ(22px);background-image:url('just-for-her-cover.png');background-size:669px 376.4px;background-position:-441px -17.6px;border:1px solid #cfbfd9}
+.front{transform:translateZ(22px);background-image:url('just-for-her-model.png');background-size:669px 376.4px;background-position:-441px -17.6px;border:1px solid #cfbfd9}
 .rear{transform:rotateY(180deg) translateZ(22px);background:linear-gradient(90deg,#e4d8ea,#fff 25%,#faf5fc 68%,#c9b8d3);border:1px solid #d5c5df;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:11px;color:var(--navy);overflow:hidden}.rear:before{content:"";position:absolute;top:50px;width:100%;height:5px;background:var(--green)}.rear:after{content:"";position:absolute;bottom:25px;width:100%;height:7px;background:#b942c9}.rear b{font:italic 23px Georgia,serif;color:#8538a1}.rear small{font-size:10px;margin-top:10px;line-height:1.35}
 .side{width:44px;height:300px;top:0;left:48px;border-radius:10px;background:linear-gradient(90deg,#c7b7d2,#faf5fc 40%,#d4c5da);overflow:hidden;display:flex;align-items:center;justify-content:center}.side:before{content:"";position:absolute;top:50px;height:6px;width:100%;background:#84c743}.side:after{content:"";position:absolute;bottom:26px;height:7px;width:100%;background:#b942c9}.side span{writing-mode:vertical-rl;font:italic 16px Georgia,serif;color:#8a489d;white-space:nowrap}.side.r{transform:rotateY(90deg) translateZ(70px)}.side.l{transform:rotateY(-90deg) translateZ(70px)}
 .cap{width:140px;height:44px;left:0;top:128px;border-radius:11px;background:linear-gradient(110deg,#f8f3fb,#c4b6ce,#fff);transform:rotateX(90deg) translateZ(150px)}.base{width:140px;height:44px;left:0;top:128px;border-radius:11px;background:#ded1e5;transform:rotateX(-90deg) translateZ(150px)}
@@ -94,14 +94,63 @@ h1,h2,h3,p{margin-top:0}h2{font-size:clamp(36px,6.2vw,78px);letter-spacing:-.055
 .cover-link{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:30px 0 0;background:white;border:1px solid #e0d5e9;border-radius:19px;padding:12px 18px;text-decoration:none}.cover-link img{width:128px;border-radius:9px}.cover-link strong{font-size:15px}.cover-link span{display:block;font-size:12px;color:var(--muted)}
 @media(max-width:850px){.problem-intro,.sim-main{grid-template-columns:1fr}.problem-message{min-height:230px}.model-layout{grid-template-columns:1fr 1fr;gap:12px}.model-stage{grid-column:1/-1;grid-row:1;min-height:420px}.feature-stack{display:contents}.callout:after,.feature-stack.right .callout:after{display:none}.callout{padding:15px}.sim-controls{padding:20px}.sim-head{padding:22px}}
 @media(max-width:460px){.nav a:nth-child(2),.nav a:nth-child(3),.nav a:nth-child(4){display:none}.problem-hero{padding-top:34px}.problem-intro h1{font-size:clamp(46px,12vw,65px)}.callout strong{font-size:15px}.callout span{font-size:12px}.feature-panel{padding:19px}.cover-link img{width:90px}.sim-disclaimer{padding:12px 18px}}
+
+/* Editorial opening and scroll-controlled product theatre */
+.problem-hero{width:min(1320px,calc(100% - 48px));padding:30px 0 58px}
+.campaign-hero{position:relative;overflow:hidden;min-height:440px;aspect-ratio:16/9;border-radius:30px;background:#102540;color:white;display:flex;align-items:center;isolation:isolate}
+.campaign-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% center;z-index:-2}
+.campaign-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#06182fe8 0%,#0a203ab8 37%,#0a203a18 69%,transparent)}
+.campaign-copy{width:min(620px,63%);padding:clamp(25px,5.5vw,82px)}
+.campaign-copy .kicker{color:#e5c5f3;letter-spacing:.14em}
+.campaign-copy h1{font-size:clamp(45px,6.7vw,96px);line-height:.99;letter-spacing:-.055em;margin:20px 0 24px;font-weight:700}
+.campaign-copy h1 em{font:italic 400 1em/1 Georgia,serif;color:#edb8f4}
+.campaign-copy p{font-size:18px;color:#e6edf7;max-width:450px;margin:0 0 27px}
+.campaign-copy .cta{background:#f6e4fa;color:#192c48}.campaign-copy .cta:hover{background:white}
+.campaign-caption{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:16px 2px 0;color:var(--muted);font-size:13px;font-weight:650}
+.product{overflow:clip}.stage-body{min-height:420px}.motion-on .stage-body{min-height:0}
+.product-runway{margin:35px 0 0}
+.scroll-stage{position:relative;border:1px solid #dbcbe7;background:radial-gradient(ellipse at 50% 35%,#fff 0%,#f8edf9 38%,#dbc1eb 100%);border-radius:28px;isolation:isolate;padding:22px clamp(16px,3vw,36px);display:grid;grid-template-rows:auto 1fr auto;gap:8px}
+.motion-on .product-runway{height:calc(100svh + 1250px)}
+.motion-on .scroll-stage{position:sticky;top:78px;height:calc(100svh - 96px);min-height:400px;max-height:820px}
+.stage-top{display:flex;justify-content:space-between;align-items:center;gap:12px;z-index:2}
+.stage-top p{margin:0;font-size:12px;font-weight:700;color:#6f4e86}.stage-top a{font-size:12px;text-decoration:none;color:var(--navy);font-weight:700;border-bottom:1px solid #ab8fc1}
+.stage-body{position:relative;display:grid;place-items:center;min-height:420px}
+.stage-body:before{content:"";position:absolute;width:min(440px,70%);aspect-ratio:1;border:1px solid #ffffffb3;border-radius:50%;z-index:-1}
+.model-view{height:100%;min-height:255px;width:100%;perspective:1100px;cursor:default;touch-action:pan-y}
+.pack{--angle:-12deg;--tilt:-5deg;--model-scale:1.12;transform:scale(var(--model-scale)) rotateX(var(--tilt)) rotateY(var(--angle));transition:none;margin-top:0;filter:none}
+.front{box-shadow:inset 2px 0 4px #fff9,inset -3px 0 5px #4c33552c;overflow:hidden}
+.front:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fff4,transparent 21%,transparent 74%,#5839781d);border-radius:inherit;pointer-events:none}
+.side{background:linear-gradient(90deg,#d6c5df,#f5eff8 25%,#fff 50%,#c1adc9);border-radius:8px}
+.rear{box-shadow:inset 5px 0 11px #836a9740,inset -4px 0 9px #9a83aa25}
+.cap{background:linear-gradient(120deg,#bfaecb,#fff5 33%,#fbf5ff 55%,#bbaac7);box-shadow:inset 0 0 3px #766488}
+.podium{width:270px;height:55px;bottom:calc(50% - 178px);background:radial-gradient(ellipse at 50% 35%,#e2cce9,#c8a9da 70%,#bda0ce);box-shadow:0 19px 33px #6949893c}
+.podium:before{content:"";position:absolute;width:120px;height:24px;left:50%;top:13px;translate:-50% 0;background:#725c8a52;filter:blur(9px);border-radius:50%}
+.orbit-card{position:absolute;width:clamp(150px,23%,249px);border:1px solid #d6c3e3;background:#ffffffd9;padding:18px 20px;border-radius:17px;box-shadow:0 9px 25px #5c3c7710;z-index:3;opacity:1;transform:none;transition:opacity .5s ease,transform .6s cubic-bezier(.22,.75,.22,1),border-color .3s,background .3s}
+.orbit-card h3{font-size:clamp(17px,2vw,22px);margin:4px 0 8px}.orbit-card p{font-size:13px;color:var(--muted);line-height:1.45;margin:0}.orbit-card .orb-num{display:inline-block;color:#8751a2;font-size:11px;font-weight:800;letter-spacing:.1em}
+.orbit-card:nth-of-type(1){left:0;top:10%}.orbit-card:nth-of-type(2){right:0;top:15%}.orbit-card:nth-of-type(3){right:0;bottom:11%}.orbit-card:nth-of-type(4){left:0;bottom:7%}
+.orbit-card:after{content:"";width:clamp(18px,3vw,42px);border-top:1px solid #9f7ab8;position:absolute;top:50%}
+.orbit-card:nth-of-type(1):after,.orbit-card:nth-of-type(4):after{left:100%}
+.orbit-card:nth-of-type(2):after,.orbit-card:nth-of-type(3):after{right:100%}
+.motion-on .orbit-card{opacity:0;transform:translateY(18px);pointer-events:none;visibility:hidden;transition:opacity .5s ease,transform .6s cubic-bezier(.22,.75,.22,1),visibility 0s linear .5s}
+.motion-on .orbit-card.is-revealed{opacity:.72;transform:none;visibility:visible;transition-delay:0s}
+.motion-on .orbit-card.is-current{opacity:1;background:#fff;border-color:#9466b7;box-shadow:0 12px 35px #79519c21}
+.stage-bottom{z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:5px}
+.stage-progress{flex:1;max-width:360px;height:4px;background:#cdb7df;border-radius:99px;overflow:hidden}.stage-progress span{display:block;height:100%;width:var(--stage-progress,0%);background:#8856a5;border-radius:99px}
+.stage-steps{display:flex;align-items:center;gap:8px}.stage-steps button{width:33px;height:33px;border-radius:50%;border:1px solid #c7b0d7;background:#ffffff9e;color:#604075;font-size:12px;font-weight:800}.stage-steps button[aria-current=step]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.scroll-instruction{font-size:12px;font-weight:700;color:#6f4e86;margin:0;white-space:nowrap}
+.stage-steps,.stage-progress,.scroll-instruction{display:none}.motion-on .stage-steps,.motion-on .stage-progress,.motion-on .scroll-instruction{display:flex}
+@media(max-width:950px){.orbit-card{width:23%;padding:11px 12px}.orbit-card p{font-size:12px}.pack{--model-scale:.97}.podium{width:220px;bottom:calc(50% - 153px)}}
+@media(max-width:670px){.campaign-hero{min-height:600px;aspect-ratio:auto;align-items:end}.campaign-hero>img{object-position:80% center}.campaign-hero:after{background:linear-gradient(0deg,#06182ff9 0%,#06182fd9 34%,#0a203a26 69%,transparent 100%)}.campaign-copy{width:100%;padding:30px 24px}.campaign-copy h1{font-size:clamp(43px,10vw,64px);margin:12px 0}.campaign-copy p{font-size:16px;margin-bottom:18px}.campaign-caption{align-items:start;flex-direction:column;gap:4px}.problem-hero{width:calc(100% - 32px)}.motion-on .product-runway{height:calc(100svh + 920px)}.scroll-stage{padding:15px 12px;border-radius:20px}.stage-body{display:flex;flex-direction:column;justify-content:center;gap:8px}.stage-body:before{top:8%;width:250px}.model-view{height:68%;min-height:210px;flex:1}.pack{--model-scale:.75}.podium{width:177px;height:40px;bottom:calc(50% - 120px)}.orbit-card{width:100%;position:static;padding:12px 14px;box-shadow:none}.orbit-card:after{display:none}.orbit-card h3{font-size:17px;margin:0 0 3px}.orbit-card p{font-size:12px}.motion-on .orbit-card{position:absolute;bottom:0!important;top:auto!important;left:0!important;right:0!important;min-height:100px}.motion-on .orbit-card:not(.is-current){opacity:0;visibility:hidden}.motion-on .model-view{position:absolute;top:0;height:calc(100% - 113px);min-height:0}.scroll-instruction{display:none!important}.stage-bottom{padding-top:4px}.stage-steps button{width:29px;height:29px}.stage-top p,.stage-top a{font-size:11px}}
+@media(max-height:650px){.motion-on .scroll-stage{top:73px;height:calc(100svh - 85px);min-height:330px}.pack{--model-scale:.76}.podium{width:175px;height:35px;bottom:calc(50% - 114px)}.orbit-card{padding:9px 13px}.orbit-card h3{font-size:16px;margin:2px 0 4px}.orbit-card p{font-size:12px}.scroll-stage{gap:3px;padding-top:10px;padding-bottom:10px}}
+@media(prefers-reduced-motion:reduce){.product-runway{height:auto!important}.scroll-stage{position:relative!important;height:auto!important;min-height:0!important}.stage-body{display:flex;flex-direction:column;gap:10px}.model-view{height:350px;flex:auto}.orbit-card{position:static!important;width:100%;visibility:visible!important;opacity:1!important;transform:none!important}.orbit-card:after{display:none}.stage-steps,.stage-progress,.scroll-instruction{display:none!important}}
 </style>
 </head>
 <body>
 <header class="top"><div class="shell"><a class="back" href="index.html#projects">← Portfolio</a><nav class="nav" aria-label="Case study"><a href="#experience">Problem</a><a href="#research">Research</a><a href="#concept">Concept</a><a href="#launch">Launch</a><a href="#contribution">My role</a></nav></div></header>
 <main>
 <section class="problem-hero shell" aria-labelledby="hero-title">
-<div class="hero-header"><span>TEAM MIC DROP · PRODUCT INNOVATION</span><span class="edition">Over The Wall · Season 4 · 2025 · National semi-finalist</span></div>
-<div class="problem-intro"><div><span class="kicker">The problem behind Just For Her</span><h1 id="hero-title">Life doesn't pause.<br><em>Care should fit.</em></h1><p class="lede">Menstrual discomfort can interrupt work, study and travel. Privacy, access and the convenience of existing options helped shape our product idea.</p><a class="cta" href="#experience">Explore the problem ↓</a></div><div class="problem-message"><strong>Care that<br>empowers.</strong><p>Just For Her · A student-led women's wellness concept</p></div></div>
+<div class="campaign-hero"><img src="just-for-her-cover.png" alt="Concept packaging in a premium lavender and navy wellness campaign setting" fetchpriority="high"><div class="campaign-copy"><span class="kicker">Just For Her · Care that empowers</span><h1 id="hero-title">Life doesn’t pause.<br><em>Care should fit.</em></h1><p>Exploring a more convenient way to approach everyday menstrual comfort.</p><a class="cta" href="#experience">Discover the problem ↓</a></div></div>
+<div class="campaign-caption"><span>Team Mic Drop · Over The Wall Season 4</span><span>National semi-finalist · Student product concept</span></div>
 </section>
 <section class="scenario-section shell" id="experience" aria-labelledby="experience-title">
 <div class="sim reveal"><div class="sim-head"><h2 id="experience-title">Put the problem in context.</h2><span class="note">Interactive design exploration</span></div>
@@ -117,12 +166,20 @@ h1,h2,h3,p{margin-top:0}h2{font-size:clamp(36px,6.2vw,78px);letter-spacing:-.055
 </div></section>
 <section class="band product" id="concept"><div class="shell">
 <div class="reveal" style="text-align:center;max-width:800px;margin:auto"><span class="kicker">The invention · Just For Her</span><h2>Comfort, designed<br><em>around her.</em></h2><p class="lede" style="margin:0 auto">A compact topical comfort stick, proposed as a Parachute brand extension. Explore the packaging and the thinking behind each feature.</p></div>
-<div class="model-layout reveal">
-<div class="feature-stack"><button class="callout" type="button" aria-pressed="true" data-feature="portable"><strong>Portable format</strong><span>Fits everyday routines</span></button><button class="callout" type="button" aria-pressed="false" data-feature="discreet"><strong>Discreet design</strong><span>Privacy by design</span></button></div>
-<div class="model-stage"><div class="model-view" id="model-view" aria-label="Interactive three-dimensional concept package"><div class="podium"></div><div class="pack" id="pack"><div class="face front"></div><div class="face rear"><b>Just For Her</b><small>Care that empowers<br><br>Student product concept<br>Not for sale</small></div><div class="face side r"><span>Care that empowers</span></div><div class="face side l"><span>Just For Her</span></div><div class="face cap"></div><div class="face base"></div></div></div><div class="model-tools"><button id="spin" type="button">Rotate 360°</button><input type="range" id="angle" min="-180" max="180" value="-15" aria-label="Rotate packaging angle"><button id="front" type="button">Front</button></div><p class="model-label">Drag or slide to rotate · Interactive packaging mock-up</p></div>
-<div class="feature-stack right"><button class="callout" type="button" aria-pressed="false" data-feature="format"><strong>Stick applicator</strong><span>Convenient format</span></button><button class="callout" type="button" aria-pressed="false" data-feature="identity"><strong>Brand identity</strong><span>Care and dignity</span></button></div></div>
-<div class="feature-panel" id="feature-panel" aria-live="polite"><h3>Designed to go with her.</h3><p>A small, carry-friendly package was intended to fit into a handbag or everyday essentials.</p></div>
-<a class="cover-link" href="just-for-her-cover.png" target="_blank" rel="noopener"><img src="just-for-her-cover.png" alt="Just For Her concept cover"><div style="flex:1"><strong>View the competition concept cover</strong><span>Product visual · proposed identity</span></div><b>↗</b></a>
+<div class="product-runway" id="product-runway">
+<div class="scroll-stage" id="scroll-stage">
+<div class="stage-top"><p id="stage-caption">Product features</p><a href="#after-product">Skip reveal ↓</a></div>
+<div class="stage-body">
+<div class="model-view" aria-label="Illustrative three-dimensional packaging"><div class="podium"></div><div class="pack" id="pack"><div class="face front"></div><div class="face rear"><b>Just For Her</b><small>Care that empowers<br><br>Student product concept<br>Not for sale</small></div><div class="face side r"><span>Care that empowers</span></div><div class="face side l"><span>Just For Her</span></div><div class="face cap"></div><div class="face base"></div></div></div>
+<article class="orbit-card" data-step="0"><span class="orb-num">Portable format</span><h3>Designed to go with her.</h3><p>Compact packaging intended to fit into daily essentials.</p></article>
+<article class="orbit-card" data-step="1"><span class="orb-num">Discreet design</span><h3>Privacy by design.</h3><p>A self-contained form for everyday convenience.</p></article>
+<article class="orbit-card" data-step="2"><span class="orb-num">Stick applicator</span><h3>Simple to handle.</h3><p>A proposed stick format, with ease of use as a design goal.</p></article>
+<article class="orbit-card" data-step="3"><span class="orb-num">Brand identity</span><h3>Care that empowers.</h3><p>Lavender, green and navy express care, dignity and brand familiarity.</p></article>
+</div>
+<div class="stage-bottom"><p class="scroll-instruction">Scroll to rotate</p><div class="stage-progress" aria-hidden="true"><span></span></div><div class="stage-steps" aria-label="Jump to product feature"><button type="button" data-jump="0" aria-label="Portable format" aria-current="step">1</button><button type="button" data-jump="1" aria-label="Discreet design">2</button><button type="button" data-jump="2" aria-label="Stick applicator">3</button><button type="button" data-jump="3" aria-label="Brand identity">4</button></div></div>
+</div></div>
+<div id="after-product"></div>
+<a class="cover-link" href="just-for-her-cover.png" target="_blank" rel="noopener"><img src="just-for-her-cover.png" alt="Just For Her concept cover"><div style="flex:1"><strong>View the concept campaign artwork</strong><span>Product visual · proposed identity</span></div><b>↗</b></a>
 <p class="note" style="margin-top:20px;text-align:center">Illustrative 3D packaging reconstruction, not a manufactured product. Intended benefits are design goals; safety, efficacy, formulation and regulatory approval would require validation.</p>
 </div></section>
 <section class="band dark" id="launch"><div class="shell">
@@ -175,21 +232,21 @@ h1,h2,h3,p{margin-top:0}h2{font-size:clamp(36px,6.2vw,78px);letter-spacing:-.055
  let context='campus',method='heat';
  function scenario(){const c=contexts[context],m=methods[method],el=document.getElementById('scenario-result');el.classList.remove('swap');el.innerHTML='<span class="sim-context">'+c[0]+' · '+m[0]+'</span><h3>'+m[1]+'</h3><p>'+m[2]+' '+c[1]+'.</p><div class="need"><i>→</i><span>Design opportunity: '+c[2]+'</span></div>';void el.offsetWidth;el.classList.add('swap')}
  document.querySelectorAll('[data-context],[data-method]').forEach(b=>b.addEventListener('click',()=>{const key=b.dataset.context?'context':'method';if(key==='context')context=b.dataset.context;else method=b.dataset.method;document.querySelectorAll('[data-'+key+']').forEach(el=>el.setAttribute('aria-pressed',String(el===b)));scenario()}));
- const pack=document.getElementById('pack'),view=document.getElementById('model-view'),slider=document.getElementById('angle'),spin=document.getElementById('spin');
- let angle=-15,drag=false,lastX=0,raf=0,spinning=false;
- const normalize=a=>((a+180)%360+360)%360-180;
- function rotate(a){angle=a;pack.style.setProperty('--angle',a+'deg');slider.value=normalize(a)}
- function stop(){if(raf)cancelAnimationFrame(raf);raf=0;spinning=false;spin.textContent=reduce.matches?'Turn 90°':'Rotate 360°';view.classList.remove('dragging')}
- slider.addEventListener('input',()=>{stop();rotate(angle+normalize(Number(slider.value)-angle))});
- document.getElementById('front').addEventListener('click',()=>{stop();rotate(angle-normalize(angle))});
- spin.addEventListener('click',()=>{if(spinning){stop();return}if(reduce.matches){rotate(angle+90);return}stop();spinning=true;spin.textContent='Stop';view.classList.add('dragging');const start=performance.now(),initial=angle;
- function tick(now){const t=Math.min(1,(now-start)/2200);rotate(initial+360*(.5-.5*Math.cos(Math.PI*t)));if(t<1)raf=requestAnimationFrame(tick);else stop()}raf=requestAnimationFrame(tick)});
- if(reduce.matches)spin.textContent='Turn 90°';
- view.addEventListener('pointerdown',e=>{if(e.button!==0)return;stop();drag=true;lastX=e.clientX;view.classList.add('dragging');view.setPointerCapture(e.pointerId)});
- view.addEventListener('pointermove',e=>{if(!drag)return;rotate(angle+(e.clientX-lastX)*.75);lastX=e.clientX});
- function release(){drag=false;view.classList.remove('dragging')}view.addEventListener('pointerup',release);view.addEventListener('pointercancel',release);view.addEventListener('lostpointercapture',release);
- const details={portable:[-15,'Designed to go with her.','A small, carry-friendly package was intended to fit into a handbag or everyday essentials.'],discreet:[70,'Care with privacy in mind.','A compact form and self-contained packaging aim to make the routine less conspicuous.'],format:[-65,'A self-contained format.','The stick form was proposed for straightforward handling, without promising a particular health outcome.'],identity:[180,'Care that empowers.','The lavender, green and navy palette connects the proposal’s care-led identity with the parent-brand concept.']};
- document.querySelectorAll('[data-feature]').forEach(b=>b.addEventListener('click',()=>{stop();document.querySelectorAll('[data-feature]').forEach(el=>el.setAttribute('aria-pressed',String(el===b)));const d=details[b.dataset.feature];rotate(angle+normalize(d[0]-angle));const panel=document.getElementById('feature-panel');panel.classList.remove('swap');panel.innerHTML='<h3>'+d[1]+'</h3><p>'+d[2]+'</p>';void panel.offsetWidth;panel.classList.add('swap')}));
+
+ const pack=document.getElementById('pack'),runway=document.getElementById('product-runway'),stage=document.getElementById('scroll-stage');
+ const cards=[...stage.querySelectorAll('[data-step]')],jumps=[...stage.querySelectorAll('[data-jump]')];
+ let current=-1,target=0,shown=0,frame=0;
+ const motionAllowed=()=>!reduce.matches && innerHeight>=520;const thresholds=[0,.26,.51,.76],names=['Portable format','Discreet design','Stick applicator','Brand identity'];
+ function measure(){const r=runway.getBoundingClientRect();const top=parseFloat(getComputedStyle(stage).top)||78;const distance=Math.max(1,runway.offsetHeight-stage.offsetHeight);return Math.max(0,Math.min(1,(top-r.top)/distance))}
+ function render(p){pack.style.setProperty('--angle',(-12-348*p)+'deg');pack.style.setProperty('--tilt',(-4-4*Math.sin(Math.PI*p))+'deg');stage.style.setProperty('--stage-progress',(p*100)+'%');
+ let active=0;thresholds.forEach((v,i)=>{if(p>=v)active=i});
+ if(active!==current){current=active;cards.forEach((c,i)=>{c.classList.toggle('is-revealed',i<=active);c.classList.toggle('is-current',i===active)});jumps.forEach((b,i)=>{if(i===active)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});document.getElementById('stage-caption').textContent=names[active]+' · Scroll to explore'}
+ }
+ function animate(){shown+=(target-shown)*.19;if(Math.abs(target-shown)<.001){shown=target;render(shown);frame=0;return}render(shown);frame=requestAnimationFrame(animate)}
+ function update(){if(!motionAllowed())return;target=measure();if(!frame){frame=requestAnimationFrame(animate)}}
+ function mode(){document.documentElement.classList.toggle('motion-on',motionAllowed());if(!motionAllowed()){if(frame)cancelAnimationFrame(frame);frame=0;cards.forEach(c=>{c.classList.remove('is-current','is-revealed')});pack.style.setProperty('--angle','-12deg');document.getElementById('stage-caption').textContent='Product features'}else{current=-1;shown=target=measure();render(shown)}}
+ jumps.forEach((b,i)=>b.addEventListener('click',()=>{const top=parseFloat(getComputedStyle(stage).top)||78;const position=scrollY+runway.getBoundingClientRect().top-top;const distance=runway.offsetHeight-stage.offsetHeight;scrollTo({top:position+distance*(i===0?.015:thresholds[i]+.035),behavior:reduce.matches?'auto':'smooth'})}));
+ addEventListener('scroll',update,{passive:true});addEventListener('resize',mode);reduce.addEventListener?.('change',mode);mode();
 
 })();
 </script>
